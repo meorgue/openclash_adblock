@@ -1,9 +1,9 @@
-# Version: 202612290457
+# Version: 202612291807
 # Title: oisd nsfw_small
 # Description: Block. Don't break.
 # Syntax: Domains (wildcards)
-# Entries: 17942
-# Last modified: 2026-12-29T04:57:05+0000
+# Entries: 18018
+# Last modified: 2026-12-29T18:07:52+0000
 # Expires: 1 hours
 # License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 # Maintainer: Stephan van Ruth
@@ -26,6 +26,7 @@ payload:
   - DOMAIN-SUFFIX,0595.com
   - DOMAIN-SUFFIX,072project.com
   - DOMAIN-SUFFIX,074se.com
+  - DOMAIN-SUFFIX,0cili.com
   - DOMAIN-SUFFIX,0cili.org
   - DOMAIN-SUFFIX,0porn.cc
   - DOMAIN-SUFFIX,0xxx.ws
@@ -77,6 +78,7 @@ payload:
   - DOMAIN-SUFFIX,18abused.com
   - DOMAIN-SUFFIX,18adultgames.com
   - DOMAIN-SUFFIX,18ccc.tv
+  - DOMAIN-SUFFIX,18closeup.net
   - DOMAIN-SUFFIX,18comic.ink
   - DOMAIN-SUFFIX,18comic.vip
   - DOMAIN-SUFFIX,18comix.org
@@ -94,6 +96,7 @@ payload:
   - DOMAIN-SUFFIX,18nakedteens.top
   - DOMAIN-SUFFIX,18ntr.com
   - DOMAIN-SUFFIX,18p.fun
+  - DOMAIN-SUFFIX,18porn.in
   - DOMAIN-SUFFIX,18porn.sex
   - DOMAIN-SUFFIX,18porn.wtf
   - DOMAIN-SUFFIX,18porncomic.com
@@ -106,6 +109,7 @@ payload:
   - DOMAIN-SUFFIX,18tube.sex
   - DOMAIN-SUFFIX,18tube.xxx
   - DOMAIN-SUFFIX,18tubehd.com
+  - DOMAIN-SUFFIX,18vlxx.com
   - DOMAIN-SUFFIX,18vr.com
   - DOMAIN-SUFFIX,18xhamster.com
   - DOMAIN-SUFFIX,18xsk.cc
@@ -125,6 +129,7 @@ payload:
   - DOMAIN-SUFFIX,1filmy4wep.store
   - DOMAIN-SUFFIX,1filmyfly.online
   - DOMAIN-SUFFIX,1hanime.com
+  - DOMAIN-SUFFIX,1hentai.info
   - DOMAIN-SUFFIX,1imgporn.site
   - DOMAIN-SUFFIX,1jgg.com
   - DOMAIN-SUFFIX,1kejian.com
@@ -145,6 +150,7 @@ payload:
   - DOMAIN-SUFFIX,1zz2.com
   - DOMAIN-SUFFIX,2000y.net
   - DOMAIN-SUFFIX,2021porno.com
+  - DOMAIN-SUFFIX,2023porno.com
   - DOMAIN-SUFFIX,2026copy.com
   - DOMAIN-SUFFIX,2048.cc
   - DOMAIN-SUFFIX,2048.tw
@@ -293,6 +299,7 @@ payload:
   - DOMAIN-SUFFIX,4love.blog
   - DOMAIN-SUFFIX,4play.to
   - DOMAIN-SUFFIX,4porn.com
+  - DOMAIN-SUFFIX,4porn.one
   - DOMAIN-SUFFIX,4porncomic.com
   - DOMAIN-SUFFIX,4tube.com
   - DOMAIN-SUFFIX,4tunaporn.com
@@ -339,6 +346,7 @@ payload:
   - DOMAIN-SUFFIX,57cg4.com
   - DOMAIN-SUFFIX,57cg9.com
   - DOMAIN-SUFFIX,57duanju.co
+  - DOMAIN-SUFFIX,57duanju.com
   - DOMAIN-SUFFIX,57duanju.net
   - DOMAIN-SUFFIX,57duanju.org
   - DOMAIN-SUFFIX,59keyifliseyirler34545252.shop
@@ -385,6 +393,7 @@ payload:
   - DOMAIN-SUFFIX,777livecams.com
   - DOMAIN-SUFFIX,777porn.com
   - DOMAIN-SUFFIX,777xporn.com
+  - DOMAIN-SUFFIX,77judi.net
   - DOMAIN-SUFFIX,78999.com
   - DOMAIN-SUFFIX,7dak.com
   - DOMAIN-SUFFIX,7dakalr17.info
@@ -426,6 +435,7 @@ payload:
   - DOMAIN-SUFFIX,8xxx.pics
   - DOMAIN-SUFFIX,8zoo.net
   - DOMAIN-SUFFIX,9-eyes.com
+  - DOMAIN-SUFFIX,911tanhua.com
   - DOMAIN-SUFFIX,9188porn.com
   - DOMAIN-SUFFIX,9191md.me
   - DOMAIN-SUFFIX,91blv.com
@@ -495,6 +505,7 @@ payload:
   - DOMAIN-SUFFIX,9xmovies.here
   - DOMAIN-SUFFIX,9xmovies.rich
   - DOMAIN-SUFFIX,9xmovies.shiksha
+  - DOMAIN-SUFFIX,9xmovies.shopping
   - DOMAIN-SUFFIX,a-hadaka.jp
   - DOMAIN-SUFFIX,a-hentai.tv
   - DOMAIN-SUFFIX,a1maal.com
@@ -541,6 +552,7 @@ payload:
   - DOMAIN-SUFFIX,abgindoterbaru.com
   - DOMAIN-SUFFIX,abgnews.online
   - DOMAIN-SUFFIX,abgtop.shop
+  - DOMAIN-SUFFIX,abhiwebtech.com
   - DOMAIN-SUFFIX,abilian.com
   - DOMAIN-SUFFIX,abjav.com
   - DOMAIN-SUFFIX,abjav.me
@@ -597,6 +609,7 @@ payload:
   - DOMAIN-SUFFIX,adnlt.com
   - DOMAIN-SUFFIX,adonismale.com
   - DOMAIN-SUFFIX,adouga.net
+  - DOMAIN-SUFFIX,adresmedikal.net
   - DOMAIN-SUFFIX,adseek.site
   - DOMAIN-SUFFIX,adstub.net
   - DOMAIN-SUFFIX,adult
@@ -642,13 +655,11 @@ payload:
   - DOMAIN-SUFFIX,adultfilmindex.com
   - DOMAIN-SUFFIX,adultfilmstarcontent.com
   - DOMAIN-SUFFIX,adultfolio.com
-  - DOMAIN-SUFFIX,adultfriendfinder.co.uk
   - DOMAIN-SUFFIX,adultfriendfinder.com
   - DOMAIN-SUFFIX,adultgamescollector.com
   - DOMAIN-SUFFIX,adultgameson.com
   - DOMAIN-SUFFIX,adultgamesworld.com
   - DOMAIN-SUFFIX,adultgle.com
-  - DOMAIN-SUFFIX,adultgun.com
   - DOMAIN-SUFFIX,adulthis.com
   - DOMAIN-SUFFIX,adultinfojpn.com
   - DOMAIN-SUFFIX,adultiptv.net
@@ -745,7 +756,6 @@ payload:
   - DOMAIN-SUFFIX,ai-ero-gazou.com
   - DOMAIN-SUFFIX,ai-porn.ai
   - DOMAIN-SUFFIX,ai-undress.ai
-  - DOMAIN-SUFFIX,ai18cm.com
   - DOMAIN-SUFFIX,aiallure.com
   - DOMAIN-SUFFIX,aiangels.io
   - DOMAIN-SUFFIX,aibooru.download
@@ -803,6 +813,7 @@ payload:
   - DOMAIN-SUFFIX,all-dojki.ru
   - DOMAIN-SUFFIX,all-japanporn.com
   - DOMAIN-SUFFIX,all18xxx.com
+  - DOMAIN-SUFFIX,allaisex.com
   - DOMAIN-SUFFIX,allanal.com
   - DOMAIN-SUFFIX,allboner.com
   - DOMAIN-SUFFIX,allburma.com
@@ -841,6 +852,8 @@ payload:
   - DOMAIN-SUFFIX,allthukha.com
   - DOMAIN-SUFFIX,alluretube.com
   - DOMAIN-SUFFIX,alluringartprints.com
+  - DOMAIN-SUFFIX,allxh.blog
+  - DOMAIN-SUFFIX,allxh.life
   - DOMAIN-SUFFIX,allxh.live
   - DOMAIN-SUFFIX,allxporno.com
   - DOMAIN-SUFFIX,allxxx.tv
@@ -907,6 +920,7 @@ payload:
   - DOMAIN-SUFFIX,amateurgirls.info
   - DOMAIN-SUFFIX,amateurkit.com
   - DOMAIN-SUFFIX,amateurmasturbations.com
+  - DOMAIN-SUFFIX,amateurmex.com
   - DOMAIN-SUFFIX,amateurmompics.com
   - DOMAIN-SUFFIX,amateurpicpost.com
   - DOMAIN-SUFFIX,amateurpin.xxx
@@ -925,7 +939,6 @@ payload:
   - DOMAIN-SUFFIX,americanwota.com
   - DOMAIN-SUFFIX,ametart.com
   - DOMAIN-SUFFIX,amigos.com
-  - DOMAIN-SUFFIX,ammoavailability.com
   - DOMAIN-SUFFIX,amoel.cafe
   - DOMAIN-SUFFIX,amopornobr.com
   - DOMAIN-SUFFIX,amourangels.com
@@ -959,7 +972,6 @@ payload:
   - DOMAIN-SUFFIX,analpics.com
   - DOMAIN-SUFFIX,analpics.pro
   - DOMAIN-SUFFIX,analplanet.com
-  - DOMAIN-SUFFIX,analporn-videos.com
   - DOMAIN-SUFFIX,analporn.tv
   - DOMAIN-SUFFIX,analporngifs.com
   - DOMAIN-SUFFIX,analpornvids.com
@@ -1007,18 +1019,17 @@ payload:
   - DOMAIN-SUFFIX,animalpornrocks.com
   - DOMAIN-SUFFIX,animals-xnxx.com
   - DOMAIN-SUFFIX,animalsbestialityporn.com
-  - DOMAIN-SUFFIX,animalsex.blue
   - DOMAIN-SUFFIX,animalsex.gold
   - DOMAIN-SUFFIX,animalsex.me
   - DOMAIN-SUFFIX,animalsex.video
   - DOMAIN-SUFFIX,animalsexdog.net
   - DOMAIN-SUFFIX,animalsexgay.com
+  - DOMAIN-SUFFIX,animalsexx.net
   - DOMAIN-SUFFIX,animalsporn.net
   - DOMAIN-SUFFIX,animalxxxbestiality.com
   - DOMAIN-SUFFIX,animalzooporn.net
   - DOMAIN-SUFFIX,animalzooporn.rocks
   - DOMAIN-SUFFIX,anime-h.net
-  - DOMAIN-SUFFIX,anime-pornmovies.com
   - DOMAIN-SUFFIX,animehentaihub.com
   - DOMAIN-SUFFIX,animehentaila.com
   - DOMAIN-SUFFIX,animehentaixhub.com
@@ -1056,6 +1067,8 @@ payload:
   - DOMAIN-SUFFIX,antbyw.com
   - DOMAIN-SUFFIX,anteel.xyz
   - DOMAIN-SUFFIX,antepbayanlar.com
+  - DOMAIN-SUFFIX,antmszci.online
+  - DOMAIN-SUFFIX,anxxxtube.com
   - DOMAIN-SUFFIX,anyafiaszex.net
   - DOMAIN-SUFFIX,anybunny.casa
   - DOMAIN-SUFFIX,anybunny.me
@@ -1243,13 +1256,13 @@ payload:
   - DOMAIN-SUFFIX,ashemaletv.com
   - DOMAIN-SUFFIX,ashleymadison.com
   - DOMAIN-SUFFIX,ashwoodvalleywiki.com
+  - DOMAIN-SUFFIX,asiabf.com
   - DOMAIN-SUFFIX,asiafind.com
   - DOMAIN-SUFFIX,asiafriendfinder.com
   - DOMAIN-SUFFIX,asiamonstr.com
   - DOMAIN-SUFFIX,asian-bondage.com
   - DOMAIN-SUFFIX,asian-girl.net
   - DOMAIN-SUFFIX,asian-japanporn.com
-  - DOMAIN-SUFFIX,asian-pornvideos.com
   - DOMAIN-SUFFIX,asian-tube.name
   - DOMAIN-SUFFIX,asian-xxx.net
   - DOMAIN-SUFFIX,asianasspics.com
@@ -1292,7 +1305,6 @@ payload:
   - DOMAIN-SUFFIX,asianpornlabs.com
   - DOMAIN-SUFFIX,asianpornlove.com
   - DOMAIN-SUFFIX,asianpornmovies.com
-  - DOMAIN-SUFFIX,asianpornok.com
   - DOMAIN-SUFFIX,asianpornspot.com
   - DOMAIN-SUFFIX,asianpornxl.com
   - DOMAIN-SUFFIX,asianpussyz.com
@@ -1313,7 +1325,6 @@ payload:
   - DOMAIN-SUFFIX,asianstream.net
   - DOMAIN-SUFFIX,asiantb.com
   - DOMAIN-SUFFIX,asiantgirl.com
-  - DOMAIN-SUFFIX,asianthumbs.org
   - DOMAIN-SUFFIX,asiantube.tv
   - DOMAIN-SUFFIX,asiantubexxx.net
   - DOMAIN-SUFFIX,asianude4u.net
@@ -1362,6 +1373,7 @@ payload:
   - DOMAIN-SUFFIX,asstr.info
   - DOMAIN-SUFFIX,asstr.org
   - DOMAIN-SUFFIX,asstraffic.com
+  - DOMAIN-SUFFIX,assunporno.com
   - DOMAIN-SUFFIX,asswanks.com
   - DOMAIN-SUFFIX,assylum.com
   - DOMAIN-SUFFIX,astalavr.com
@@ -1397,8 +1409,8 @@ payload:
   - DOMAIN-SUFFIX,auntymazax10.guru
   - DOMAIN-SUFFIX,auntymazax55.watch
   - DOMAIN-SUFFIX,auntynights.com
+  - DOMAIN-SUFFIX,aussieflingfinder.com
   - DOMAIN-SUFFIX,aussiflirtz.com
-  - DOMAIN-SUFFIX,austintownvideo.com
   - DOMAIN-SUFFIX,av-collection.com
   - DOMAIN-SUFFIX,av-e-body.com
   - DOMAIN-SUFFIX,av-photograph.com
@@ -1460,6 +1472,7 @@ payload:
   - DOMAIN-SUFFIX,avjb.com
   - DOMAIN-SUFFIX,avjiali.com
   - DOMAIN-SUFFIX,avjok.com
+  - DOMAIN-SUFFIX,avjpan.com
   - DOMAIN-SUFFIX,avkuy123.com
   - DOMAIN-SUFFIX,avkuy24.com
   - DOMAIN-SUFFIX,avlang.com
@@ -1622,17 +1635,18 @@ payload:
   - DOMAIN-SUFFIX,badteensporn.net
   - DOMAIN-SUFFIX,badteenspunished.com
   - DOMAIN-SUFFIX,badwap.live
-  - DOMAIN-SUFFIX,badwhale.com
   - DOMAIN-SUFFIX,baihewenku.com
   - DOMAIN-SUFFIX,baihubi.com
   - DOMAIN-SUFFIX,baixarhentais.com
   - DOMAIN-SUFFIX,bakecaincontrii.com
   - DOMAIN-SUFFIX,bakufu.jp
+  - DOMAIN-SUFFIX,bakulbokep.com
   - DOMAIN-SUFFIX,balancetanude.fr
   - DOMAIN-SUFFIX,balancetonporn.com
   - DOMAIN-SUFFIX,balbums.st
   - DOMAIN-SUFFIX,baldwetpussy.com
   - DOMAIN-SUFFIX,balkanjizz.com
+  - DOMAIN-SUFFIX,balkanporn.com
   - DOMAIN-SUFFIX,ballbusting-guru.org
   - DOMAIN-SUFFIX,ballkyihd.com
   - DOMAIN-SUFFIX,ballsnboobs.com
@@ -1651,8 +1665,8 @@ payload:
   - DOMAIN-SUFFIX,bangbrosblackporn.com
   - DOMAIN-SUFFIX,bangbrosnetwork.com
   - DOMAIN-SUFFIX,bangbrosteenporn.com
-  - DOMAIN-SUFFIX,bangbus.com
   - DOMAIN-SUFFIX,bangla-choti.in
+  - DOMAIN-SUFFIX,banglachodargolpo.com
   - DOMAIN-SUFFIX,banglachoti.live
   - DOMAIN-SUFFIX,banglachoti.uk
   - DOMAIN-SUFFIX,banglachoti.vip
@@ -1673,7 +1687,6 @@ payload:
   - DOMAIN-SUFFIX,banglaxxxvideos.com
   - DOMAIN-SUFFIX,bangmaxxing.com
   - DOMAIN-SUFFIX,bangtubevideos.com
-  - DOMAIN-SUFFIX,bangvan.com
   - DOMAIN-SUFFIX,bangyoulater.net
   - DOMAIN-SUFFIX,bannedsextapes.com
   - DOMAIN-SUFFIX,banyoqueen.cc
@@ -1729,9 +1742,9 @@ payload:
   - DOMAIN-SUFFIX,bbwmovies.com
   - DOMAIN-SUFFIX,bbwpictures.com
   - DOMAIN-SUFFIX,bbwpornfilm.com
-  - DOMAIN-SUFFIX,bbwpornpics.com
   - DOMAIN-SUFFIX,bbwpornvideos.com
   - DOMAIN-SUFFIX,bbwpussytube.com
+  - DOMAIN-SUFFIX,bbwsex4u.com
   - DOMAIN-SUFFIX,bbwtubesex.com
   - DOMAIN-SUFFIX,bbxxxx.com
   - DOMAIN-SUFFIX,bcshuku.com
@@ -1798,10 +1811,10 @@ payload:
   - DOMAIN-SUFFIX,beastysexlinks.com
   - DOMAIN-SUFFIX,beastythumbs.com
   - DOMAIN-SUFFIX,beate-uhse-movie.com
+  - DOMAIN-SUFFIX,beautiful-tranny.com
   - DOMAIN-SUFFIX,beautifulagony.com
   - DOMAIN-SUFFIX,beautifulasspics.com
   - DOMAIN-SUFFIX,beautifulgirlsex.com
-  - DOMAIN-SUFFIX,beauty-angels.com
   - DOMAIN-SUFFIX,beautygocams.com
   - DOMAIN-SUFFIX,beautyxxxmovies.click
   - DOMAIN-SUFFIX,bebasindo.org
@@ -1923,6 +1936,7 @@ payload:
   - DOMAIN-SUFFIX,bestsexpositions.com
   - DOMAIN-SUFFIX,bestsextube.com
   - DOMAIN-SUFFIX,bestsexyblog.com
+  - DOMAIN-SUFFIX,beststripchat.com
   - DOMAIN-SUFFIX,bestteenxxx.com
   - DOMAIN-SUFFIX,besttrannytube.com
   - DOMAIN-SUFFIX,bestvibe.co.uk
@@ -2122,6 +2136,7 @@ payload:
   - DOMAIN-SUFFIX,boafoda.me
   - DOMAIN-SUFFIX,boafoda.porn
   - DOMAIN-SUFFIX,bobmovs.com
+  - DOMAIN-SUFFIX,bobokep.com
   - DOMAIN-SUFFIX,bobolike.com
   - DOMAIN-SUFFIX,boboporn.com
   - DOMAIN-SUFFIX,bobosco.com
@@ -2177,8 +2192,10 @@ payload:
   - DOMAIN-SUFFIX,bokepcrot.rent
   - DOMAIN-SUFFIX,bokepcrot.tours
   - DOMAIN-SUFFIX,bokepcrot.vin
+  - DOMAIN-SUFFIX,bokepcrotin.com
   - DOMAIN-SUFFIX,bokepdesu.com
   - DOMAIN-SUFFIX,bokepdo.net
+  - DOMAIN-SUFFIX,bokepdood.tokyo
   - DOMAIN-SUFFIX,bokepflix.org
   - DOMAIN-SUFFIX,bokepgemini.com
   - DOMAIN-SUFFIX,bokephdx.net
@@ -2219,12 +2236,14 @@ payload:
   - DOMAIN-SUFFIX,bokepindo13.email
   - DOMAIN-SUFFIX,bokepindo13.locker
   - DOMAIN-SUFFIX,bokepindo13.motorcycles
+  - DOMAIN-SUFFIX,bokepindo21.cfd
   - DOMAIN-SUFFIX,bokepindoav.com
   - DOMAIN-SUFFIX,bokepindoh.cash
   - DOMAIN-SUFFIX,bokepindoh.date
   - DOMAIN-SUFFIX,bokepindoh.energy
   - DOMAIN-SUFFIX,bokepindoh.exchange
   - DOMAIN-SUFFIX,bokepindoh.motorcycles
+  - DOMAIN-SUFFIX,bokepindoh.onl
   - DOMAIN-SUFFIX,bokepindoh.support
   - DOMAIN-SUFFIX,bokepindoh.team
   - DOMAIN-SUFFIX,bokepindoh.xxx
@@ -2235,6 +2254,7 @@ payload:
   - DOMAIN-SUFFIX,bokepindonesia.me
   - DOMAIN-SUFFIX,bokepindonesia.store
   - DOMAIN-SUFFIX,bokepindopro.com
+  - DOMAIN-SUFFIX,bokepindoterbaru.co
   - DOMAIN-SUFFIX,bokepindoterbaru.site
   - DOMAIN-SUFFIX,bokepindoterbaru1.com
   - DOMAIN-SUFFIX,bokepindox.vip
@@ -2260,6 +2280,7 @@ payload:
   - DOMAIN-SUFFIX,bokepmov.com
   - DOMAIN-SUFFIX,bokepmun.com
   - DOMAIN-SUFFIX,bokepnoz.co
+  - DOMAIN-SUFFIX,bokepnoz.me
   - DOMAIN-SUFFIX,bokepnoz.net
   - DOMAIN-SUFFIX,bokepnusantara.com
   - DOMAIN-SUFFIX,bokepome.com
@@ -2273,6 +2294,7 @@ payload:
   - DOMAIN-SUFFIX,bokepsin.cv
   - DOMAIN-SUFFIX,bokepsin.org
   - DOMAIN-SUFFIX,bokepsmp.asia
+  - DOMAIN-SUFFIX,bokepsmp.net
   - DOMAIN-SUFFIX,bokepsubindo.me
   - DOMAIN-SUFFIX,bokepsut.in
   - DOMAIN-SUFFIX,bokepterkini.com
@@ -2280,8 +2302,10 @@ payload:
   - DOMAIN-SUFFIX,bokeptod.pro
   - DOMAIN-SUFFIX,bokeptoket.app
   - DOMAIN-SUFFIX,bokeptoket.com
+  - DOMAIN-SUFFIX,bokeptoket.hair
   - DOMAIN-SUFFIX,bokeptulen.com
   - DOMAIN-SUFFIX,bokepturbo.com
+  - DOMAIN-SUFFIX,bokeptv.org
   - DOMAIN-SUFFIX,bokepud.in
   - DOMAIN-SUFFIX,bokepvibe.com
   - DOMAIN-SUFFIX,bokepviral.cc
@@ -2340,7 +2364,6 @@ payload:
   - DOMAIN-SUFFIX,bongacamrus.com
   - DOMAIN-SUFFIX,bongacams-chat.com
   - DOMAIN-SUFFIX,bongacams-ru.com
-  - DOMAIN-SUFFIX,bongacams-sexy.com
   - DOMAIN-SUFFIX,bongacams.be
   - DOMAIN-SUFFIX,bongacams.biz
   - DOMAIN-SUFFIX,bongacams.cam
@@ -2379,7 +2402,6 @@ payload:
   - DOMAIN-SUFFIX,bongacams31.com
   - DOMAIN-SUFFIX,bongacams32.com
   - DOMAIN-SUFFIX,bongacams33.com
-  - DOMAIN-SUFFIX,bongacams34.com
   - DOMAIN-SUFFIX,bongacams35.com
   - DOMAIN-SUFFIX,bongacams36.com
   - DOMAIN-SUFFIX,bongacams38.com
@@ -2469,7 +2491,6 @@ payload:
   - DOMAIN-SUFFIX,boobse.com
   - DOMAIN-SUFFIX,boobsphoto.name
   - DOMAIN-SUFFIX,boobsradar.com
-  - DOMAIN-SUFFIX,boobycam.net
   - DOMAIN-SUFFIX,boobychristmas.com
   - DOMAIN-SUFFIX,boobyday.com
   - DOMAIN-SUFFIX,boobylegends.com
@@ -2523,7 +2544,6 @@ payload:
   - DOMAIN-SUFFIX,boyfriendfree.com
   - DOMAIN-SUFFIX,boyfriendfun.com
   - DOMAIN-SUFFIX,boyfriendgay.com
-  - DOMAIN-SUFFIX,boyfriendgun.com
   - DOMAIN-SUFFIX,boyfriendhut.com
   - DOMAIN-SUFFIX,boyfriendkey.com
   - DOMAIN-SUFFIX,boyfriendmix.com
@@ -2595,6 +2615,7 @@ payload:
   - DOMAIN-SUFFIX,bravotube.net
   - DOMAIN-SUFFIX,bravotube.tv
   - DOMAIN-SUFFIX,brazilian-transsexuals.com
+  - DOMAIN-SUFFIX,brazilianhotwife.com
   - DOMAIN-SUFFIX,brazz-girls.com
   - DOMAIN-SUFFIX,brazz.org
   - DOMAIN-SUFFIX,brazzers.ai
@@ -2651,7 +2672,6 @@ payload:
   - DOMAIN-SUFFIX,bucetinha.blog
   - DOMAIN-SUFFIX,bucetinhas.net
   - DOMAIN-SUFFIX,buddy.net
-  - DOMAIN-SUFFIX,buddyprofits.com
   - DOMAIN-SUFFIX,bugilonly.com
   - DOMAIN-SUFFIX,bukaporn.net
   - DOMAIN-SUFFIX,bukkake.to
@@ -2705,11 +2725,12 @@ payload:
   - DOMAIN-SUFFIX,cadinot.fr
   - DOMAIN-SUFFIX,cadplays.com
   - DOMAIN-SUFFIX,cafedesire.com
-  - DOMAIN-SUFFIX,caibaedu.com
   - DOMAIN-SUFFIX,caichat.ai
   - DOMAIN-SUFFIX,caitatd.com
   - DOMAIN-SUFFIX,caitlin.top
+  - DOMAIN-SUFFIX,caiunanet.ws
   - DOMAIN-SUFFIX,cake.ski
+  - DOMAIN-SUFFIX,calcinhamolhada.com.br
   - DOMAIN-SUFFIX,calexotics.com
   - DOMAIN-SUFFIX,callingfans.com
   - DOMAIN-SUFFIX,callmebaby.com
@@ -2717,7 +2738,6 @@ payload:
   - DOMAIN-SUFFIX,callofboobies.com
   - DOMAIN-SUFFIX,cam-content.com
   - DOMAIN-SUFFIX,cam-girl.com
-  - DOMAIN-SUFFIX,cam-girls.org
   - DOMAIN-SUFFIX,cam2camuk.com
   - DOMAIN-SUFFIX,cam2love.com
   - DOMAIN-SUFFIX,cam4.com
@@ -2729,13 +2749,11 @@ payload:
   - DOMAIN-SUFFIX,cam7.com
   - DOMAIN-SUFFIX,camarads.com
   - DOMAIN-SUFFIX,camarena.live
-  - DOMAIN-SUFFIX,camation.com
   - DOMAIN-SUFFIX,cambaddies.com
   - DOMAIN-SUFFIX,cambanger.com
   - DOMAIN-SUFFIX,cambb.club
   - DOMAIN-SUFFIX,cambb.xxx
   - DOMAIN-SUFFIX,cambeauties.com
-  - DOMAIN-SUFFIX,cambimbo.com
   - DOMAIN-SUFFIX,camboystube.net
   - DOMAIN-SUFFIX,camcaps.me
   - DOMAIN-SUFFIX,camcaps.net
@@ -2856,6 +2874,7 @@ payload:
   - DOMAIN-SUFFIX,camvideos.me
   - DOMAIN-SUFFIX,camvideos.org
   - DOMAIN-SUFFIX,camvideos.tv
+  - DOMAIN-SUFFIX,camvideoshub.com
   - DOMAIN-SUFFIX,camvolt.com
   - DOMAIN-SUFFIX,camw.com
   - DOMAIN-SUFFIX,camwh.com
@@ -2886,7 +2905,6 @@ payload:
   - DOMAIN-SUFFIX,camzchat.com
   - DOMAIN-SUFFIX,camzey.com
   - DOMAIN-SUFFIX,camzilla.tv
-  - DOMAIN-SUFFIX,camzora.com
   - DOMAIN-SUFFIX,camzter.tv
   - DOMAIN-SUFFIX,candaberdua.store
   - DOMAIN-SUFFIX,candfans.jp
@@ -2921,7 +2939,6 @@ payload:
   - DOMAIN-SUFFIX,carnalplus.com
   - DOMAIN-SUFFIX,carpediem.fr
   - DOMAIN-SUFFIX,cartoon-freeporn.com
-  - DOMAIN-SUFFIX,cartoon-pornmovies.com
   - DOMAIN-SUFFIX,cartoon-sexmovies.com
   - DOMAIN-SUFFIX,cartoon18.com
   - DOMAIN-SUFFIX,cartoonporn.art
@@ -2939,6 +2956,7 @@ payload:
   - DOMAIN-SUFFIX,cartoonpornvids.com
   - DOMAIN-SUFFIX,cartoonprn.com
   - DOMAIN-SUFFIX,cartoonsworld.vip
+  - DOMAIN-SUFFIX,cartoonvideos247.com
   - DOMAIN-SUFFIX,casadasexibidas.com
   - DOMAIN-SUFFIX,casadoscontos.com.br
   - DOMAIN-SUFFIX,cashmodels.com
@@ -2958,6 +2976,7 @@ payload:
   - DOMAIN-SUFFIX,caveporn.com
   - DOMAIN-SUFFIX,cavporn.com
   - DOMAIN-SUFFIX,cb.dev
+  - DOMAIN-SUFFIX,cbcam2cam.com
   - DOMAIN-SUFFIX,cbexplorer.com
   - DOMAIN-SUFFIX,cbhours.com
   - DOMAIN-SUFFIX,cbxyz.com
@@ -3011,6 +3030,7 @@ payload:
   - DOMAIN-SUFFIX,cerdma.com
   - DOMAIN-SUFFIX,ceritagila.com
   - DOMAIN-SUFFIX,ceritakongkekmelayu.com
+  - DOMAIN-SUFFIX,ceritalucahrogol.com
   - DOMAIN-SUFFIX,ceritasex.cc
   - DOMAIN-SUFFIX,ceritasore.store
   - DOMAIN-SUFFIX,ceskeporno.cz
@@ -3025,7 +3045,6 @@ payload:
   - DOMAIN-SUFFIX,channelai.ai
   - DOMAIN-SUFFIX,chaopescao.cl
   - DOMAIN-SUFFIX,charaxai.com
-  - DOMAIN-SUFFIX,chastidrill.app
   - DOMAIN-SUFFIX,chat-jordanian.com
   - DOMAIN-SUFFIX,chat-rulet-18.com
   - DOMAIN-SUFFIX,chat-ruletka-18.com
@@ -3070,10 +3089,12 @@ payload:
   - DOMAIN-SUFFIX,chatzone.com
   - DOMAIN-SUFFIX,chatzozo.com
   - DOMAIN-SUFFIX,chaudlapin.be
+  - DOMAIN-SUFFIX,chcesiespotkac.com
   - DOMAIN-SUFFIX,cheapcamshows.com
   - DOMAIN-SUFFIX,cheapphonesexxx.com
   - DOMAIN-SUFFIX,check.porn
   - DOMAIN-SUFFIX,checkporn.cc
+  - DOMAIN-SUFFIX,checkpussy.com
   - DOMAIN-SUFFIX,cheekylocals.com
   - DOMAIN-SUFFIX,cheemsporn.net
   - DOMAIN-SUFFIX,chengguodj.com
@@ -3087,12 +3108,14 @@ payload:
   - DOMAIN-SUFFIX,chicafruta.com
   - DOMAIN-SUFFIX,chicagospankingreview.org
   - DOMAIN-SUFFIX,chicasencam.com
+  - DOMAIN-SUFFIX,chichgai.one
   - DOMAIN-SUFFIX,chichgaixinh.vip
   - DOMAIN-SUFFIX,chichikoutei.com
   - DOMAIN-SUFFIX,chickenranchlive.com
   - DOMAIN-SUFFIX,chicks.club
   - DOMAIN-SUFFIX,chickspout.com
   - DOMAIN-SUFFIX,chickteases.com
+  - DOMAIN-SUFFIX,chicomania.net
   - DOMAIN-SUFFIX,chiggywiggy.com
   - DOMAIN-SUFFIX,chigua.com
   - DOMAIN-SUFFIX,chijolog.com
@@ -3106,6 +3129,7 @@ payload:
   - DOMAIN-SUFFIX,chinapornoxxx.com
   - DOMAIN-SUFFIX,chinaxxxvideo.com
   - DOMAIN-SUFFIX,chinchinhan.com
+  - DOMAIN-SUFFIX,chinese-angels.com
   - DOMAIN-SUFFIX,chineseav.net
   - DOMAIN-SUFFIX,chinesefriendfinder.com
   - DOMAIN-SUFFIX,chinesehdsex.com
@@ -3115,6 +3139,7 @@ payload:
   - DOMAIN-SUFFIX,chinesexhamster.com
   - DOMAIN-SUFFIX,chiralism.net
   - DOMAIN-SUFFIX,chocam.com
+  - DOMAIN-SUFFIX,chochox.xxx
   - DOMAIN-SUFFIX,chococams.com
   - DOMAIN-SUFFIX,chocolatemodels.com
   - DOMAIN-SUFFIX,chodna.cam
@@ -3149,6 +3174,7 @@ payload:
   - DOMAIN-SUFFIX,chudai.live
   - DOMAIN-SUFFIX,chudai.video
   - DOMAIN-SUFFIX,chudaifolk.com
+  - DOMAIN-SUFFIX,chudaimms.com
   - DOMAIN-SUFFIX,chudporn.com
   - DOMAIN-SUFFIX,chun18.com
   - DOMAIN-SUFFIX,chunlou.tv
@@ -3166,7 +3192,6 @@ payload:
   - DOMAIN-SUFFIX,cin.mom
   - DOMAIN-SUFFIX,cin.pw
   - DOMAIN-SUFFIX,cin.wtf
-  - DOMAIN-SUFFIX,cincina.com
   - DOMAIN-SUFFIX,cindymovies.com
   - DOMAIN-SUFFIX,cinemacult.com
   - DOMAIN-SUFFIX,cinepornogratis.com
@@ -3195,6 +3220,7 @@ payload:
   - DOMAIN-SUFFIX,climaxcontoseroticos.com
   - DOMAIN-SUFFIX,cling-ai.com
   - DOMAIN-SUFFIX,clipf.com
+  - DOMAIN-SUFFIX,cliphot69.golf
   - DOMAIN-SUFFIX,cliphotfb.com
   - DOMAIN-SUFFIX,cliphotss.com
   - DOMAIN-SUFFIX,cliphotvnz.monster
@@ -3241,7 +3267,6 @@ payload:
   - DOMAIN-SUFFIX,clubpornpics.com
   - DOMAIN-SUFFIX,clubrcanada.com
   - DOMAIN-SUFFIX,clubsapphire.com
-  - DOMAIN-SUFFIX,clubsextury21.com
   - DOMAIN-SUFFIX,clubsweethearts.com
   - DOMAIN-SUFFIX,clubtempted.com
   - DOMAIN-SUFFIX,cluset.com
@@ -3299,12 +3324,14 @@ payload:
   - DOMAIN-SUFFIX,completeporndatabase.com
   - DOMAIN-SUFFIX,comunidadcams.com
   - DOMAIN-SUFFIX,conejox.com
-  - DOMAIN-SUFFIX,contenthubs6.com
   - DOMAIN-SUFFIX,contoerotico.blog
   - DOMAIN-SUFFIX,contos.blog.br
   - DOMAIN-SUFFIX,contosadultos.club
   - DOMAIN-SUFFIX,contosdesexo.com
+  - DOMAIN-SUFFIX,contoseroticos.blog.br
   - DOMAIN-SUFFIX,contoseroticos.com
+  - DOMAIN-SUFFIX,contoseroticos.info
+  - DOMAIN-SUFFIX,contoseroticosbr.com
   - DOMAIN-SUFFIX,contoseroticosonline.com
   - DOMAIN-SUFFIX,controlher.live
   - DOMAIN-SUFFIX,conxxx.pro
@@ -3330,6 +3357,8 @@ payload:
   - DOMAIN-SUFFIX,coreklen.com
   - DOMAIN-SUFFIX,corexxx.com
   - DOMAIN-SUFFIX,cornersex.com
+  - DOMAIN-SUFFIX,cornotv.com
+  - DOMAIN-SUFFIX,coroascaseiras.com
   - DOMAIN-SUFFIX,coroasdoxvideos.com
   - DOMAIN-SUFFIX,coroasmaduras.net
   - DOMAIN-SUFFIX,corporal.com
@@ -3373,7 +3402,6 @@ payload:
   - DOMAIN-SUFFIX,createaishemale.com
   - DOMAIN-SUFFIX,createhentai.com
   - DOMAIN-SUFFIX,createporn.com
-  - DOMAIN-SUFFIX,creatorcollege.com
   - DOMAIN-SUFFIX,creatorlovers.com
   - DOMAIN-SUFFIX,crekiss.com
   - DOMAIN-SUFFIX,cremz.com
@@ -3491,7 +3519,6 @@ payload:
   - DOMAIN-SUFFIX,dadcams.com
   - DOMAIN-SUFFIX,dadcrush.com
   - DOMAIN-SUFFIX,daddy4k.com
-  - DOMAIN-SUFFIX,daddyfuckmovies.com
   - DOMAIN-SUFFIX,daddysdesire.info
   - DOMAIN-SUFFIX,daemon-hentai.com
   - DOMAIN-SUFFIX,dafreeporn.com
@@ -3544,7 +3571,6 @@ payload:
   - DOMAIN-SUFFIX,datezone.com
   - DOMAIN-SUFFIX,dating.nu
   - DOMAIN-SUFFIX,datingpornstar.com
-  - DOMAIN-SUFFIX,davalka.cc
   - DOMAIN-SUFFIX,davalka.online
   - DOMAIN-SUFFIX,daydayav.com
   - DOMAIN-SUFFIX,dayporner.com
@@ -3553,6 +3579,7 @@ payload:
   - DOMAIN-SUFFIX,dbnaked.com
   - DOMAIN-SUFFIX,dbtosses.com
   - DOMAIN-SUFFIX,dcbosf.com
+  - DOMAIN-SUFFIX,dcciu.shop
   - DOMAIN-SUFFIX,ddirt.com
   - DOMAIN-SUFFIX,ddlgvideo.com
   - DOMAIN-SUFFIX,ddose007.homes
@@ -3576,6 +3603,7 @@ payload:
   - DOMAIN-SUFFIX,deephot.net
   - DOMAIN-SUFFIX,deepkpop.com
   - DOMAIN-SUFFIX,deeplush.com
+  - DOMAIN-SUFFIX,deepnude.ca
   - DOMAIN-SUFFIX,deeps.net
   - DOMAIN-SUFFIX,deepstrip.com
   - DOMAIN-SUFFIX,deepundress.app
@@ -3583,6 +3611,7 @@ payload:
   - DOMAIN-SUFFIX,definefetish.com
   - DOMAIN-SUFFIX,defloration.biz
   - DOMAIN-SUFFIX,defloration.com
+  - DOMAIN-SUFFIX,defloration.download
   - DOMAIN-SUFFIX,defloration.tv
   - DOMAIN-SUFFIX,deflr.com
   - DOMAIN-SUFFIX,dehatisexvideo.com
@@ -3708,6 +3737,7 @@ payload:
   - DOMAIN-SUFFIX,desimms2.site
   - DOMAIN-SUFFIX,desimoj.com
   - DOMAIN-SUFFIX,desimoja.com
+  - DOMAIN-SUFFIX,desinude.me
   - DOMAIN-SUFFIX,desinx.com
   - DOMAIN-SUFFIX,desipapa.cam
   - DOMAIN-SUFFIX,desipapa.pro
@@ -3724,6 +3754,7 @@ payload:
   - DOMAIN-SUFFIX,desipornlist.com
   - DOMAIN-SUFFIX,desipornmms.com
   - DOMAIN-SUFFIX,desipornphoto.com
+  - DOMAIN-SUFFIX,desiporntube.me
   - DOMAIN-SUFFIX,desipornvideos.cc
   - DOMAIN-SUFFIX,desipussy.in
   - DOMAIN-SUFFIX,desire-and-passion.com
@@ -3772,6 +3803,7 @@ payload:
   - DOMAIN-SUFFIX,desivids.pro
   - DOMAIN-SUFFIX,desiviral.cc
   - DOMAIN-SUFFIX,desiviral2.com
+  - DOMAIN-SUFFIX,desiviralhub.bond
   - DOMAIN-SUFFIX,desiwood.online
   - DOMAIN-SUFFIX,desix.to
   - DOMAIN-SUFFIX,desixcams.com
@@ -3840,7 +3872,9 @@ payload:
   - DOMAIN-SUFFIX,dickratingsonly.com
   - DOMAIN-SUFFIX,dicksoutdoors.com
   - DOMAIN-SUFFIX,dicksporno.com
+  - DOMAIN-SUFFIX,dicrotin.bar
   - DOMAIN-SUFFIX,dicrotin.click
+  - DOMAIN-SUFFIX,dicrotin.guru
   - DOMAIN-SUFFIX,die.bz
   - DOMAIN-SUFFIX,dieoff.org
   - DOMAIN-SUFFIX,digichat.it
@@ -3896,6 +3930,7 @@ payload:
   - DOMAIN-SUFFIX,dirtyzone.com
   - DOMAIN-SUFFIX,discreethookups.co.uk
   - DOMAIN-SUFFIX,discreetlocals.co.uk
+  - DOMAIN-SUFFIX,disney-porn.com
   - DOMAIN-SUFFIX,disponivel.com
   - DOMAIN-SUFFIX,disporn.info
   - DOMAIN-SUFFIX,distintas.net
@@ -3911,6 +3946,7 @@ payload:
   - DOMAIN-SUFFIX,djz525.com
   - DOMAIN-SUFFIX,dk028.com
   - DOMAIN-SUFFIX,dk5ew.com
+  - DOMAIN-SUFFIX,dlbbs.com
   - DOMAIN-SUFFIX,dlgal.com
   - DOMAIN-SUFFIX,dlsjs.com
   - DOMAIN-SUFFIX,dlsjs.net
@@ -3920,6 +3956,7 @@ payload:
   - DOMAIN-SUFFIX,dmrenwu.com
   - DOMAIN-SUFFIX,dms-net.org
   - DOMAIN-SUFFIX,dmsik.com
+  - DOMAIN-SUFFIX,dmwvahcy.cc
   - DOMAIN-SUFFIX,dmzjmp.com
   - DOMAIN-SUFFIX,dna300.com
   - DOMAIN-SUFFIX,dnaav.com
@@ -4016,6 +4053,7 @@ payload:
   - DOMAIN-SUFFIX,doits.top
   - DOMAIN-SUFFIX,dojing.net
   - DOMAIN-SUFFIX,dojki.biz
+  - DOMAIN-SUFFIX,dojki.pro
   - DOMAIN-SUFFIX,dojki.tv
   - DOMAIN-SUFFIX,dojki.xxx
   - DOMAIN-SUFFIX,dojrzalerandkowanie.com
@@ -4032,9 +4070,11 @@ payload:
   - DOMAIN-SUFFIX,domlepen.com
   - DOMAIN-SUFFIX,domlust.com
   - DOMAIN-SUFFIX,dongbibi.com
+  - DOMAIN-SUFFIX,dongdam.pro
   - DOMAIN-SUFFIX,donggoudi.com
   - DOMAIN-SUFFIX,dongmanmanhua.cn
   - DOMAIN-SUFFIX,dongtoico.me
+  - DOMAIN-SUFFIX,dongtoico.pro
   - DOMAIN-SUFFIX,donkparty.com
   - DOMAIN-SUFFIX,donpaja.com
   - DOMAIN-SUFFIX,donpornovideos.com
@@ -4055,6 +4095,7 @@ payload:
   - DOMAIN-SUFFIX,dothewife.com
   - DOMAIN-SUFFIX,dotmaal.com
   - DOMAIN-SUFFIX,doucolle.net
+  - DOMAIN-SUFFIX,douga-byurnco.info
   - DOMAIN-SUFFIX,doujin-freee.cc
   - DOMAIN-SUFFIX,doujin-lc.net
   - DOMAIN-SUFFIX,doujin-th.com
@@ -4063,6 +4104,7 @@ payload:
   - DOMAIN-SUFFIX,doujin.sexy
   - DOMAIN-SUFFIX,doujin4u.net
   - DOMAIN-SUFFIX,doujin69.com
+  - DOMAIN-SUFFIX,doujin89.net
   - DOMAIN-SUFFIX,doujindesu.tv
   - DOMAIN-SUFFIX,doujindesu.uk
   - DOMAIN-SUFFIX,doujinland.info
@@ -4089,7 +4131,6 @@ payload:
   - DOMAIN-SUFFIX,dporn.com
   - DOMAIN-SUFFIX,dpporn.com
   - DOMAIN-SUFFIX,dpselection.net
-  - DOMAIN-SUFFIX,drbigboobs.com
   - DOMAIN-SUFFIX,drbokep.org
   - DOMAIN-SUFFIX,drbokep.pro
   - DOMAIN-SUFFIX,drbokep18.com
@@ -4111,6 +4152,7 @@ payload:
   - DOMAIN-SUFFIX,droch.one
   - DOMAIN-SUFFIX,droch.pro
   - DOMAIN-SUFFIX,drochats.com
+  - DOMAIN-SUFFIX,drochilovo.com
   - DOMAIN-SUFFIX,drollfreeporn.com
   - DOMAIN-SUFFIX,drollxxxtube.com
   - DOMAIN-SUFFIX,drollxxxvideos.com
@@ -4224,6 +4266,7 @@ payload:
   - DOMAIN-SUFFIX,eboobstore.com
   - DOMAIN-SUFFIX,ebookrenta.com
   - DOMAIN-SUFFIX,ebooxa.com
+  - DOMAIN-SUFFIX,ebporn.com
   - DOMAIN-SUFFIX,ebtease.com
   - DOMAIN-SUFFIX,ebun.one
   - DOMAIN-SUFFIX,ebvids.com
@@ -4273,6 +4316,7 @@ payload:
   - DOMAIN-SUFFIX,elephanttube.com
   - DOMAIN-SUFFIX,elergonomista.com
   - DOMAIN-SUFFIX,elgranonan.com
+  - DOMAIN-SUFFIX,elgranonan.pro
   - DOMAIN-SUFFIX,elitebabes.com
   - DOMAIN-SUFFIX,elitemate.com
   - DOMAIN-SUFFIX,elivecams.com
@@ -4350,8 +4394,8 @@ payload:
   - DOMAIN-SUFFIX,ero-labs.com
   - DOMAIN-SUFFIX,ero-labs.global
   - DOMAIN-SUFFIX,ero-labs.guru
+  - DOMAIN-SUFFIX,ero-one.jp
   - DOMAIN-SUFFIX,ero-sceny.com
-  - DOMAIN-SUFFIX,ero-sceny.ru
   - DOMAIN-SUFFIX,ero-sceny.site
   - DOMAIN-SUFFIX,ero-taikendan.net
   - DOMAIN-SUFFIX,ero-tits.club
@@ -4456,6 +4500,7 @@ payload:
   - DOMAIN-SUFFIX,eroscena.com
   - DOMAIN-SUFFIX,eroscripts.com
   - DOMAIN-SUFFIX,erosexus.com
+  - DOMAIN-SUFFIX,erosflixs.xyz
   - DOMAIN-SUFFIX,erosgen.com
   - DOMAIN-SUFFIX,erosguia.com
   - DOMAIN-SUFFIX,erosguia.com.br
@@ -4479,6 +4524,7 @@ payload:
   - DOMAIN-SUFFIX,eroticax.com
   - DOMAIN-SUFFIX,eroticbeauties.net
   - DOMAIN-SUFFIX,eroticbeauty.com
+  - DOMAIN-SUFFIX,eroticcomagazine.com
   - DOMAIN-SUFFIX,erotichub.live
   - DOMAIN-SUFFIX,eroticiracconti.it
   - DOMAIN-SUFFIX,eroticity.net
@@ -4510,6 +4556,7 @@ payload:
   - DOMAIN-SUFFIX,erotikkoleksiyon.com
   - DOMAIN-SUFFIX,erotikle3.lat
   - DOMAIN-SUFFIX,erotische-hypnose.com
+  - DOMAIN-SUFFIX,erotizimfilmizle2.cc
   - DOMAIN-SUFFIX,eroto4ka.pro
   - DOMAIN-SUFFIX,erovi.jp
   - DOMAIN-SUFFIX,erovideochat.pw
@@ -4530,12 +4577,14 @@ payload:
   - DOMAIN-SUFFIX,escort-galleries.com
   - DOMAIN-SUFFIX,escort-ireland.com
   - DOMAIN-SUFFIX,escort.it
+  - DOMAIN-SUFFIX,escort365.xxx
   - DOMAIN-SUFFIX,escortbabylon.net
   - DOMAIN-SUFFIX,escortdirectory.com
   - DOMAIN-SUFFIX,escortface.com
   - DOMAIN-SUFFIX,escortfinderuk.co.uk
   - DOMAIN-SUFFIX,escortforumit.xxx
   - DOMAIN-SUFFIX,escortfox.com
+  - DOMAIN-SUFFIX,escortfrance.fr
   - DOMAIN-SUFFIX,escorthub.org
   - DOMAIN-SUFFIX,escortify.co.nz
   - DOMAIN-SUFFIX,escortlandeurope.com
@@ -4551,6 +4600,7 @@ payload:
   - DOMAIN-SUFFIX,esexporn.info
   - DOMAIN-SUFFIX,esextoys24.pl
   - DOMAIN-SUFFIX,eshentai.tv
+  - DOMAIN-SUFFIX,esmeringhoy.com
   - DOMAIN-SUFFIX,espaceplaisir.fr
   - DOMAIN-SUFFIX,esposasymaridos.com
   - DOMAIN-SUFFIX,essexpc.net
@@ -4585,7 +4635,6 @@ payload:
   - DOMAIN-SUFFIX,evexxx.com
   - DOMAIN-SUFFIX,evexxx.me
   - DOMAIN-SUFFIX,evilangel.com
-  - DOMAIN-SUFFIX,evilangelfilms.com
   - DOMAIN-SUFFIX,evojav.pro
   - DOMAIN-SUFFIX,evolvedfights.com
   - DOMAIN-SUFFIX,evooli.com
@@ -4658,7 +4707,6 @@ payload:
   - DOMAIN-SUFFIX,fakedriver.net
   - DOMAIN-SUFFIX,fakehub.com
   - DOMAIN-SUFFIX,fakelay.com
-  - DOMAIN-SUFFIX,faketaxi.work
   - DOMAIN-SUFFIX,faketaxi1.com
   - DOMAIN-SUFFIX,fakings.com
   - DOMAIN-SUFFIX,fakku.net
@@ -4707,10 +4755,10 @@ payload:
   - DOMAIN-SUFFIX,fansmine.com
   - DOMAIN-SUFFIX,fansporno.com
   - DOMAIN-SUFFIX,fantasyescortblogs.com
-  - DOMAIN-SUFFIX,fantasygirlpass.com
   - DOMAIN-SUFFIX,fantasyhd.com
   - DOMAIN-SUFFIX,fantasylesbianp.com
   - DOMAIN-SUFFIX,fanteziierotice.ro
+  - DOMAIN-SUFFIX,fanty.su
   - DOMAIN-SUFFIX,fanvue.com
   - DOMAIN-SUFFIX,fanxxx.org
   - DOMAIN-SUFFIX,fap-guru.baby
@@ -4750,6 +4798,7 @@ payload:
   - DOMAIN-SUFFIX,fapaton.com
   - DOMAIN-SUFFIX,fapator.com
   - DOMAIN-SUFFIX,fapbang.com
+  - DOMAIN-SUFFIX,fapbug.com
   - DOMAIN-SUFFIX,fapcam.club
   - DOMAIN-SUFFIX,fapcat.com
   - DOMAIN-SUFFIX,fapchat.club
@@ -4801,6 +4850,7 @@ payload:
   - DOMAIN-SUFFIX,fapix.cam
   - DOMAIN-SUFFIX,fapix.cc
   - DOMAIN-SUFFIX,fapix.fun
+  - DOMAIN-SUFFIX,fapix.im
   - DOMAIN-SUFFIX,fapix.info
   - DOMAIN-SUFFIX,fapix.live
   - DOMAIN-SUFFIX,fapix.my
@@ -4850,14 +4900,12 @@ payload:
   - DOMAIN-SUFFIX,fapsofa.com
   - DOMAIN-SUFFIX,fapster.top
   - DOMAIN-SUFFIX,fapster.xxx
-  - DOMAIN-SUFFIX,fapstorm.com
   - DOMAIN-SUFFIX,faptap.net
   - DOMAIN-SUFFIX,faptape.com
   - DOMAIN-SUFFIX,faptitans.com
   - DOMAIN-SUFFIX,faptosex.com
   - DOMAIN-SUFFIX,faptotube.com
   - DOMAIN-SUFFIX,faptree.com
-  - DOMAIN-SUFFIX,faptube.com
   - DOMAIN-SUFFIX,faptv.me
   - DOMAIN-SUFFIX,fapups.com
   - DOMAIN-SUFFIX,fapvana.com
@@ -4896,7 +4944,6 @@ payload:
   - DOMAIN-SUFFIX,favcomics.com
   - DOMAIN-SUFFIX,favepornmovs.com
   - DOMAIN-SUFFIX,favepornvids.com
-  - DOMAIN-SUFFIX,favgayporn.com
   - DOMAIN-SUFFIX,favourasiansex.com
   - DOMAIN-SUFFIX,favourasianxxx.com
   - DOMAIN-SUFFIX,favoyeurtube.net
@@ -4975,7 +5022,6 @@ payload:
   - DOMAIN-SUFFIX,fetish-matters.net
   - DOMAIN-SUFFIX,fetish-pornfuck.com
   - DOMAIN-SUFFIX,fetish-pornxxx.com
-  - DOMAIN-SUFFIX,fetish-ring.com
   - DOMAIN-SUFFIX,fetish-xxxmovies.com
   - DOMAIN-SUFFIX,fetish-xxxtask.com
   - DOMAIN-SUFFIX,fetish-xxxwork.com
@@ -5034,6 +5080,7 @@ payload:
   - DOMAIN-SUFFIX,fhnation.live
   - DOMAIN-SUFFIX,fhofficial.com
   - DOMAIN-SUFFIX,fhplatinum.com
+  - DOMAIN-SUFFIX,fhup.today
   - DOMAIN-SUFFIX,fhway.live
   - DOMAIN-SUFFIX,fibtube.com
   - DOMAIN-SUFFIX,fickpension.com
@@ -5058,6 +5105,7 @@ payload:
   - DOMAIN-SUFFIX,film1k.com
   - DOMAIN-SUFFIX,film911.net
   - DOMAIN-SUFFIX,filmbokep.cc
+  - DOMAIN-SUFFIX,filmcusxhamster.com
   - DOMAIN-SUFFIX,filmedesexo.blog
   - DOMAIN-SUFFIX,filmeleporn.com
   - DOMAIN-SUFFIX,filmeporno.blog
@@ -5126,7 +5174,6 @@ payload:
   - DOMAIN-SUFFIX,firstpornvideos.cc
   - DOMAIN-SUFFIX,firstsexonline.com
   - DOMAIN-SUFFIX,firsttimeporn.website
-  - DOMAIN-SUFFIX,fishsniffer.com
   - DOMAIN-SUFFIX,fistertwister.com
   - DOMAIN-SUFFIX,fithotties.com
   - DOMAIN-SUFFIX,fitnakedgirls.com
@@ -5150,7 +5197,6 @@ payload:
   - DOMAIN-SUFFIX,flirt-seeker.com
   - DOMAIN-SUFFIX,flirt4free.com
   - DOMAIN-SUFFIX,flirt888.com
-  - DOMAIN-SUFFIX,flirtbabes.net
   - DOMAIN-SUFFIX,flirtback.com
   - DOMAIN-SUFFIX,flirtbate.com
   - DOMAIN-SUFFIX,flirtbees.com
@@ -5178,6 +5224,7 @@ payload:
   - DOMAIN-SUFFIX,flyingjizz.com
   - DOMAIN-SUFFIX,fmaal.com
   - DOMAIN-SUFFIX,fngml.com
+  - DOMAIN-SUFFIX,fnos.net
   - DOMAIN-SUFFIX,foamgirl.net
   - DOMAIN-SUFFIX,foidporn.com
   - DOMAIN-SUFFIX,folderhd.com
@@ -5185,6 +5232,7 @@ payload:
   - DOMAIN-SUFFIX,font.download
   - DOMAIN-SUFFIX,footfetishvid.com
   - DOMAIN-SUFFIX,footfriendslive.com
+  - DOMAIN-SUFFIX,footgoon.com
   - DOMAIN-SUFFIX,footjob-hd.net
   - DOMAIN-SUFFIX,footpornx.com
   - DOMAIN-SUFFIX,footstockings.com
@@ -5192,6 +5240,7 @@ payload:
   - DOMAIN-SUFFIX,forced-porn.net
   - DOMAIN-SUFFIX,forced.love
   - DOMAIN-SUFFIX,forcedcinema.net
+  - DOMAIN-SUFFIX,forcedhubby.com
   - DOMAIN-SUFFIX,forcedsex.org
   - DOMAIN-SUFFIX,forcedsexsection.com
   - DOMAIN-SUFFIX,forcefetish.net
@@ -5227,6 +5276,7 @@ payload:
   - DOMAIN-SUFFIX,foxtube.com
   - DOMAIN-SUFFIX,foxtube.net
   - DOMAIN-SUFFIX,foxtube.tv
+  - DOMAIN-SUFFIX,foxyangel.com
   - DOMAIN-SUFFIX,foxyhussies.com
   - DOMAIN-SUFFIX,foxysmut.com
   - DOMAIN-SUFFIX,foxytubes.com
@@ -5234,6 +5284,7 @@ payload:
   - DOMAIN-SUFFIX,fpoxxx1.com
   - DOMAIN-SUFFIX,fqbook.cc
   - DOMAIN-SUFFIX,fqlook.cn
+  - DOMAIN-SUFFIX,frameshd.com
   - DOMAIN-SUFFIX,francaisporno.fr
   - DOMAIN-SUFFIX,francexe.com
   - DOMAIN-SUFFIX,franks-tgirlworld.com
@@ -5347,12 +5398,12 @@ payload:
   - DOMAIN-SUFFIX,freepornhdonlinegay.com
   - DOMAIN-SUFFIX,freepornhot.com
   - DOMAIN-SUFFIX,freepornhubs.com
+  - DOMAIN-SUFFIX,freepornjet.com
   - DOMAIN-SUFFIX,freepornjpg.com
   - DOMAIN-SUFFIX,freepornlab.com
   - DOMAIN-SUFFIX,freepornluck.com
   - DOMAIN-SUFFIX,freepornmission.com
   - DOMAIN-SUFFIX,freeporno.me
-  - DOMAIN-SUFFIX,freeporno.tv
   - DOMAIN-SUFFIX,freeporno.xxx
   - DOMAIN-SUFFIX,freepornomom.com
   - DOMAIN-SUFFIX,freepornowner.com
@@ -5364,8 +5415,10 @@ payload:
   - DOMAIN-SUFFIX,freepornsize.com
   - DOMAIN-SUFFIX,freepornslug.com
   - DOMAIN-SUFFIX,freepornso.com
+  - DOMAIN-SUFFIX,freepornvideo.biz
   - DOMAIN-SUFFIX,freepornvideo.sex
   - DOMAIN-SUFFIX,freepornvideos.click
+  - DOMAIN-SUFFIX,freepornvideos.rodeo
   - DOMAIN-SUFFIX,freepornvideos.xxx
   - DOMAIN-SUFFIX,freepornvista.com
   - DOMAIN-SUFFIX,freepornvol.com
@@ -5389,6 +5442,7 @@ payload:
   - DOMAIN-SUFFIX,freesexvideos.xxx
   - DOMAIN-SUFFIX,freeshare666.com
   - DOMAIN-SUFFIX,freestrip.chat
+  - DOMAIN-SUFFIX,freestripchat.com
   - DOMAIN-SUFFIX,freeteen.sex
   - DOMAIN-SUFFIX,freethaixxx.com
   - DOMAIN-SUFFIX,freetube18.com
@@ -5416,6 +5470,7 @@ payload:
   - DOMAIN-SUFFIX,freeze.xxx
   - DOMAIN-SUFFIX,freieporno.com
   - DOMAIN-SUFFIX,freiepornofilme.com
+  - DOMAIN-SUFFIX,frekkebilder.com
   - DOMAIN-SUFFIX,fremdgehen69.com
   - DOMAIN-SUFFIX,fremdgehen69.online
   - DOMAIN-SUFFIX,frenchporn.fr
@@ -5459,6 +5514,7 @@ payload:
   - DOMAIN-SUFFIX,fsiblog.cfd
   - DOMAIN-SUFFIX,fsiblog.deals
   - DOMAIN-SUFFIX,fsiblog.diy
+  - DOMAIN-SUFFIX,fsiblog.forum
   - DOMAIN-SUFFIX,fsiblog.fyi
   - DOMAIN-SUFFIX,fsiblog.im
   - DOMAIN-SUFFIX,fsiblog.mobi
@@ -5479,12 +5535,10 @@ payload:
   - DOMAIN-SUFFIX,fsicomics.com
   - DOMAIN-SUFFIX,fsnovel.com
   - DOMAIN-SUFFIX,ftf.live
-  - DOMAIN-SUFFIX,fthismovie.com
   - DOMAIN-SUFFIX,ftmplus.com
   - DOMAIN-SUFFIX,ftopx.com
   - DOMAIN-SUFFIX,ftvgirls.com
   - DOMAIN-SUFFIX,ftvhunter.com
-  - DOMAIN-SUFFIX,ftvmagic.com
   - DOMAIN-SUFFIX,ftvmilfs.com
   - DOMAIN-SUFFIX,fu-cdn.com
   - DOMAIN-SUFFIX,fu8k.com
@@ -5550,6 +5604,7 @@ payload:
   - DOMAIN-SUFFIX,fulladultmovies.com
   - DOMAIN-SUFFIX,fullboys.cc
   - DOMAIN-SUFFIX,fullboys.com
+  - DOMAIN-SUFFIX,fullcliphot.co
   - DOMAIN-SUFFIX,fulldesisex.com
   - DOMAIN-SUFFIX,fulleroticmovies.net
   - DOMAIN-SUFFIX,fullerotiksite5.blog
@@ -5564,10 +5619,12 @@ payload:
   - DOMAIN-SUFFIX,fullporn.to
   - DOMAIN-SUFFIX,fullporner.com
   - DOMAIN-SUFFIX,fullpornlist.com
+  - DOMAIN-SUFFIX,fullporno.hu
   - DOMAIN-SUFFIX,fullporno.to
   - DOMAIN-SUFFIX,fullpornvideos.com
   - DOMAIN-SUFFIX,fullpornxxx.net
   - DOMAIN-SUFFIX,fullscatmovies.club
+  - DOMAIN-SUFFIX,fullsexlive.com
   - DOMAIN-SUFFIX,fulltaboo.tv
   - DOMAIN-SUFFIX,fulltrannytube.com
   - DOMAIN-SUFFIX,fulltube.xxx
@@ -5580,7 +5637,6 @@ payload:
   - DOMAIN-SUFFIX,fullxxxmovies.me
   - DOMAIN-SUFFIX,fullxxxvideo.net
   - DOMAIN-SUFFIX,fun1.cc
-  - DOMAIN-SUFFIX,fun720p.com
   - DOMAIN-SUFFIX,funandnearby.com
   - DOMAIN-SUFFIX,funbags.com
   - DOMAIN-SUFFIX,funcrot.net
@@ -5637,6 +5693,7 @@ payload:
   - DOMAIN-SUFFIX,g6hentai.com
   - DOMAIN-SUFFIX,ga-zoo.com
   - DOMAIN-SUFFIX,gaafo.com
+  - DOMAIN-SUFFIX,gabilechat.net
   - DOMAIN-SUFFIX,gachalifeporn.com
   - DOMAIN-SUFFIX,gafiles.com
   - DOMAIN-SUFFIX,gaimup3x.com
@@ -5648,7 +5705,6 @@ payload:
   - DOMAIN-SUFFIX,galaxyporn.net
   - DOMAIN-SUFFIX,galeridood.tokyo
   - DOMAIN-SUFFIX,galeriedesade.com
-  - DOMAIN-SUFFIX,galge.top
   - DOMAIN-SUFFIX,galleries-pornstar.com
   - DOMAIN-SUFFIX,galleries-pro.com
   - DOMAIN-SUFFIX,gallery-of-nudes.com
@@ -5720,7 +5776,6 @@ payload:
   - DOMAIN-SUFFIX,gaybaza03.top
   - DOMAIN-SUFFIX,gaybearcocks.com
   - DOMAIN-SUFFIX,gaybeastiality.net
-  - DOMAIN-SUFFIX,gaybestiality.net
   - DOMAIN-SUFFIX,gaybf.com
   - DOMAIN-SUFFIX,gaybingo.live
   - DOMAIN-SUFFIX,gaybodyblog.com
@@ -5733,6 +5788,7 @@ payload:
   - DOMAIN-SUFFIX,gayboystube.com
   - DOMAIN-SUFFIX,gayboytwink.com
   - DOMAIN-SUFFIX,gaybubble.com
+  - DOMAIN-SUFFIX,gaycammodels.net
   - DOMAIN-SUFFIX,gaycamvideos.net
   - DOMAIN-SUFFIX,gaychat.eu
   - DOMAIN-SUFFIX,gaychat.moscow
@@ -5797,7 +5853,6 @@ payload:
   - DOMAIN-SUFFIX,gayoh.com
   - DOMAIN-SUFFIX,gayonlygay.link
   - DOMAIN-SUFFIX,gayperv.com
-  - DOMAIN-SUFFIX,gayporn-apply.com
   - DOMAIN-SUFFIX,gayporn-art.com
   - DOMAIN-SUFFIX,gayporn-desire.com
   - DOMAIN-SUFFIX,gayporn-envoy.com
@@ -5812,7 +5867,6 @@ payload:
   - DOMAIN-SUFFIX,gayporn.de
   - DOMAIN-SUFFIX,gayporn.fm
   - DOMAIN-SUFFIX,gayporn.live
-  - DOMAIN-SUFFIX,gayporn.name
   - DOMAIN-SUFFIX,gayporn.supply
   - DOMAIN-SUFFIX,gayporn.video
   - DOMAIN-SUFFIX,gaypornadvance.com
@@ -5820,7 +5874,6 @@ payload:
   - DOMAIN-SUFFIX,gaypornbuddies.com
   - DOMAIN-SUFFIX,gayporncomic.com
   - DOMAIN-SUFFIX,gayporndesire.com
-  - DOMAIN-SUFFIX,gayporndone.com
   - DOMAIN-SUFFIX,gaypornforyou.com
   - DOMAIN-SUFFIX,gayporngays.com
   - DOMAIN-SUFFIX,gaypornguru27.click
@@ -5871,6 +5924,7 @@ payload:
   - DOMAIN-SUFFIX,gaytube-twinks.com
   - DOMAIN-SUFFIX,gaytube.com
   - DOMAIN-SUFFIX,gaytube.site
+  - DOMAIN-SUFFIX,gaytubefuck.com
   - DOMAIN-SUFFIX,gaytubes.tv
   - DOMAIN-SUFFIX,gaytwinktv.com
   - DOMAIN-SUFFIX,gaytxxx.com
@@ -5947,7 +6001,6 @@ payload:
   - DOMAIN-SUFFIX,gf720p.com
   - DOMAIN-SUFFIX,gfdir.com
   - DOMAIN-SUFFIX,gfgun.com
-  - DOMAIN-SUFFIX,gfhere.com
   - DOMAIN-SUFFIX,gfhole.com
   - DOMAIN-SUFFIX,gfmaps.com
   - DOMAIN-SUFFIX,gfmaths.com
@@ -5959,6 +6012,7 @@ payload:
   - DOMAIN-SUFFIX,gg-animes.com
   - DOMAIN-SUFFIX,ggbases.com
   - DOMAIN-SUFFIX,ggeemm.com
+  - DOMAIN-SUFFIX,ggininn.com
   - DOMAIN-SUFFIX,ggjav.com
   - DOMAIN-SUFFIX,ggjav.tv
   - DOMAIN-SUFFIX,ghanahookup.com
@@ -5976,6 +6030,7 @@ payload:
   - DOMAIN-SUFFIX,gifruo.com
   - DOMAIN-SUFFIX,gifsauce.com
   - DOMAIN-SUFFIX,gifscollection.com
+  - DOMAIN-SUFFIX,gifsdesexo.blog.br
   - DOMAIN-SUFFIX,gifsfor.com
   - DOMAIN-SUFFIX,gifspx.com
   - DOMAIN-SUFFIX,gifyporn.com
@@ -6021,6 +6076,7 @@ payload:
   - DOMAIN-SUFFIX,girlsgonehypnotized.com
   - DOMAIN-SUFFIX,girlsgonewild.com
   - DOMAIN-SUFFIX,girlsnudepic.com
+  - DOMAIN-SUFFIX,girlsnudeporn.com
   - DOMAIN-SUFFIX,girlsofdesire.org
   - DOMAIN-SUFFIX,girlsonlyporn.com
   - DOMAIN-SUFFIX,girlsoutwest.com
@@ -6072,11 +6128,8 @@ payload:
   - DOMAIN-SUFFIX,gofucker.net
   - DOMAIN-SUFFIX,gofuckthat.com
   - DOMAIN-SUFFIX,gogaytube.tv
-  - DOMAIN-SUFFIX,gogoangels.com
   - DOMAIN-SUFFIX,gogoasians.com
   - DOMAIN-SUFFIX,gogosexchat.com
-  - DOMAIN-SUFFIX,goindian2.com
-  - DOMAIN-SUFFIX,gokizomba.ru
   - DOMAIN-SUFFIX,gokushka.com
   - DOMAIN-SUFFIX,gold-gay.com
   - DOMAIN-SUFFIX,goldenbbw.com
@@ -6108,7 +6161,6 @@ payload:
   - DOMAIN-SUFFIX,good-gay.com
   - DOMAIN-SUFFIX,good-gay.tv
   - DOMAIN-SUFFIX,goodav17.com
-  - DOMAIN-SUFFIX,goodbonk.com
   - DOMAIN-SUFFIX,goodbro98.xyz
   - DOMAIN-SUFFIX,goodlyboys.com
   - DOMAIN-SUFFIX,goodmpeg.com
@@ -6139,6 +6191,7 @@ payload:
   - DOMAIN-SUFFIX,gotindianxxx.com
   - DOMAIN-SUFFIX,gotporn.com
   - DOMAIN-SUFFIX,gotporn.monster
+  - DOMAIN-SUFFIX,gourmandix.com
   - DOMAIN-SUFFIX,govmaal.com
   - DOMAIN-SUFFIX,goxh.blog
   - DOMAIN-SUFFIX,goxh.life
@@ -6179,7 +6232,6 @@ payload:
   - DOMAIN-SUFFIX,grannypussy.tv
   - DOMAIN-SUFFIX,grannypussytube.com
   - DOMAIN-SUFFIX,grannyswipe.com
-  - DOMAIN-SUFFIX,grannytitty.com
   - DOMAIN-SUFFIX,grannytube.net
   - DOMAIN-SUFFIX,grannytube.tv
   - DOMAIN-SUFFIX,grannytubes.com
@@ -6189,7 +6241,7 @@ payload:
   - DOMAIN-SUFFIX,gratis-sexnoveller.dk
   - DOMAIN-SUFFIX,gratispornosdeutsch.com
   - DOMAIN-SUFFIX,gratisreifefrauen.com
-  - DOMAIN-SUFFIX,gratisseksfilm.com
+  - DOMAIN-SUFFIX,gratissexfilmen.com
   - DOMAIN-SUFFIX,gratuit.xxx
   - DOMAIN-SUFFIX,gravurefit.com
   - DOMAIN-SUFFIX,grayporn.org
@@ -6230,6 +6282,7 @@ payload:
   - DOMAIN-SUFFIX,gudangbocil.surf
   - DOMAIN-SUFFIX,guialuxacompanhantes.com.br
   - DOMAIN-SUFFIX,guilty-soft.com
+  - DOMAIN-SUFFIX,gujaratisex.net
   - DOMAIN-SUFFIX,gujaratisex.site
   - DOMAIN-SUFFIX,gulabihub.com
   - DOMAIN-SUFFIX,guo-sh.com
@@ -6262,7 +6315,6 @@ payload:
   - DOMAIN-SUFFIX,h25109.com
   - DOMAIN-SUFFIX,h2porn.com
   - DOMAIN-SUFFIX,h528.com
-  - DOMAIN-SUFFIX,h86.net
   - DOMAIN-SUFFIX,hacg.casa
   - DOMAIN-SUFFIX,hacg.icu
   - DOMAIN-SUFFIX,hacg.me
@@ -6336,7 +6388,6 @@ payload:
   - DOMAIN-SUFFIX,hardcore.red
   - DOMAIN-SUFFIX,hardcorebbwtube.com
   - DOMAIN-SUFFIX,hardcorecams.me
-  - DOMAIN-SUFFIX,hardcoregayblog.com
   - DOMAIN-SUFFIX,hardcoregify.com
   - DOMAIN-SUFFIX,hardcorehive.com
   - DOMAIN-SUFFIX,hardcorepost.com
@@ -6349,13 +6400,11 @@ payload:
   - DOMAIN-SUFFIX,hardlesbiansporn.com
   - DOMAIN-SUFFIX,hardmaths.com
   - DOMAIN-SUFFIX,hardmatureclip.com
-  - DOMAIN-SUFFIX,hardmpeg.com
   - DOMAIN-SUFFIX,hardpole.com
   - DOMAIN-SUFFIX,hardporn.tube
   - DOMAIN-SUFFIX,hardporno.tube
   - DOMAIN-SUFFIX,hardpornxxx.com
   - DOMAIN-SUFFIX,hardroughfuck.com
-  - DOMAIN-SUFFIX,hardsail.com
   - DOMAIN-SUFFIX,hardsextube.com
   - DOMAIN-SUFFIX,hardsexvids.com
   - DOMAIN-SUFFIX,hardwank.com
@@ -6429,6 +6478,7 @@ payload:
   - DOMAIN-SUFFIX,hderotik6.blog
   - DOMAIN-SUFFIX,hdfilmcehennemi2.biz
   - DOMAIN-SUFFIX,hdfilmzevki.co
+  - DOMAIN-SUFFIX,hdflimizle.org
   - DOMAIN-SUFFIX,hdfreeporn.net
   - DOMAIN-SUFFIX,hdfuckporn.com
   - DOMAIN-SUFFIX,hdgay.net
@@ -6439,7 +6489,6 @@ payload:
   - DOMAIN-SUFFIX,hdgrandmaxnxx.com
   - DOMAIN-SUFFIX,hdgrannytube.com
   - DOMAIN-SUFFIX,hdhentai.tv
-  - DOMAIN-SUFFIX,hdhentaicomics.com
   - DOMAIN-SUFFIX,hdhindisex.com
   - DOMAIN-SUFFIX,hdhole.com
   - DOMAIN-SUFFIX,hdhq.xxx
@@ -6471,6 +6520,7 @@ payload:
   - DOMAIN-SUFFIX,hdporncomics.com
   - DOMAIN-SUFFIX,hdporncomics.org
   - DOMAIN-SUFFIX,hdporner.me
+  - DOMAIN-SUFFIX,hdporner.org
   - DOMAIN-SUFFIX,hdpornfree.net
   - DOMAIN-SUFFIX,hdpornfree.tv
   - DOMAIN-SUFFIX,hdpornfree.xxx
@@ -6478,7 +6528,6 @@ payload:
   - DOMAIN-SUFFIX,hdpornmax.net
   - DOMAIN-SUFFIX,hdporno.sk
   - DOMAIN-SUFFIX,hdporno.tv
-  - DOMAIN-SUFFIX,hdporno720.info
   - DOMAIN-SUFFIX,hdpornos.xxx
   - DOMAIN-SUFFIX,hdpornpics.com
   - DOMAIN-SUFFIX,hdpornpics.xxx
@@ -6517,11 +6566,13 @@ payload:
   - DOMAIN-SUFFIX,hdwetpussy.com
   - DOMAIN-SUFFIX,hdxnxx.date
   - DOMAIN-SUFFIX,hdxnxx.xxx
+  - DOMAIN-SUFFIX,hdxvipizle.com
   - DOMAIN-SUFFIX,hdxxx.tube
   - DOMAIN-SUFFIX,hdxxxi.com
   - DOMAIN-SUFFIX,hdxxxvideo.mobi
   - DOMAIN-SUFFIX,hdzog.com
   - DOMAIN-SUFFIX,hdzog.tube
+  - DOMAIN-SUFFIX,headscissorclub.com
   - DOMAIN-SUFFIX,healthyandactive.com
   - DOMAIN-SUFFIX,heatedaffairs.com
   - DOMAIN-SUFFIX,heats4me.com
@@ -6582,6 +6633,7 @@ payload:
   - DOMAIN-SUFFIX,hentai20.one
   - DOMAIN-SUFFIX,hentai247.net
   - DOMAIN-SUFFIX,hentai2read.com
+  - DOMAIN-SUFFIX,hentai3dxxxtube.com
   - DOMAIN-SUFFIX,hentai44.com
   - DOMAIN-SUFFIX,hentai4daily.com
   - DOMAIN-SUFFIX,hentai4free.net
@@ -6637,6 +6689,7 @@ payload:
   - DOMAIN-SUFFIX,hentaifromhell.org
   - DOMAIN-SUFFIX,hentaigasm.com
   - DOMAIN-SUFFIX,hentaigasm.tv
+  - DOMAIN-SUFFIX,hentaigay.com.br
   - DOMAIN-SUFFIX,hentaigaybr.com
   - DOMAIN-SUFFIX,hentaigem.com
   - DOMAIN-SUFFIX,hentaigifz.com
@@ -6673,6 +6726,7 @@ payload:
   - DOMAIN-SUFFIX,hentailib.org
   - DOMAIN-SUFFIX,hentailoop.com
   - DOMAIN-SUFFIX,hentailor.com
+  - DOMAIN-SUFFIX,hentailuxe.com
   - DOMAIN-SUFFIX,hentaimama.io
   - DOMAIN-SUFFIX,hentaimama.xxx
   - DOMAIN-SUFFIX,hentaimanga.me
@@ -6750,6 +6804,7 @@ payload:
   - DOMAIN-SUFFIX,hentaizm2.com
   - DOMAIN-SUFFIX,hentaizone.me
   - DOMAIN-SUFFIX,hentaizone.xyz
+  - DOMAIN-SUFFIX,hentaiztv.net
   - DOMAIN-SUFFIX,hentara.com
   - DOMAIN-SUFFIX,hentasis1.top
   - DOMAIN-SUFFIX,hentay.co
@@ -6784,6 +6839,7 @@ payload:
   - DOMAIN-SUFFIX,heyuri.net
   - DOMAIN-SUFFIX,heyzo.com
   - DOMAIN-SUFFIX,hfshare.me
+  - DOMAIN-SUFFIX,hgaidj.net
   - DOMAIN-SUFFIX,hgame18.com
   - DOMAIN-SUFFIX,hgays.com
   - DOMAIN-SUFFIX,hgdju.com
@@ -6805,7 +6861,6 @@ payload:
   - DOMAIN-SUFFIX,hifiporn.pw
   - DOMAIN-SUFFIX,hifun.ai
   - DOMAIN-SUFFIX,high24x7.com
-  - DOMAIN-SUFFIX,highabc.com
   - DOMAIN-SUFFIX,highporn.net
   - DOMAIN-SUFFIX,highsextube.com
   - DOMAIN-SUFFIX,highxxxtube.com
@@ -6969,6 +7024,7 @@ payload:
   - DOMAIN-SUFFIX,hornysimp.com.lv
   - DOMAIN-SUFFIX,hornystory.club
   - DOMAIN-SUFFIX,hornystudents.com
+  - DOMAIN-SUFFIX,hornytransgirls.com
   - DOMAIN-SUFFIX,hornyvilla.com
   - DOMAIN-SUFFIX,hornyvillasteam.com
   - DOMAIN-SUFFIX,hornywhores.net
@@ -7032,6 +7088,7 @@ payload:
   - DOMAIN-SUFFIX,hotguysfuck.com
   - DOMAIN-SUFFIX,hotguysnaked.net
   - DOMAIN-SUFFIX,hothindisexstories.com
+  - DOMAIN-SUFFIX,hothindisexstory.com
   - DOMAIN-SUFFIX,hothindixxx.com
   - DOMAIN-SUFFIX,hothive.co
   - DOMAIN-SUFFIX,hothole.tv
@@ -7053,14 +7110,12 @@ payload:
   - DOMAIN-SUFFIX,hotmaals.store
   - DOMAIN-SUFFIX,hotmaals.wiki
   - DOMAIN-SUFFIX,hotmaza.net
-  - DOMAIN-SUFFIX,hotmenuniverse.com
   - DOMAIN-SUFFIX,hotmilfdate.com
   - DOMAIN-SUFFIX,hotmilfphotos.com
   - DOMAIN-SUFFIX,hotmilfs.pics
   - DOMAIN-SUFFIX,hotmilfsfuck.com
   - DOMAIN-SUFFIX,hotmilftube.com
   - DOMAIN-SUFFIX,hotmom.tv
-  - DOMAIN-SUFFIX,hotmomporn.org
   - DOMAIN-SUFFIX,hotmomsvideos.com
   - DOMAIN-SUFFIX,hotmovies.com
   - DOMAIN-SUFFIX,hotmoviesforher.com
@@ -7074,7 +7129,6 @@ payload:
   - DOMAIN-SUFFIX,hotnakedoldies.com
   - DOMAIN-SUFFIX,hotnakedwomen.com
   - DOMAIN-SUFFIX,hotnatalia.com
-  - DOMAIN-SUFFIX,hotnovichok.com
   - DOMAIN-SUFFIX,hotntubes.com
   - DOMAIN-SUFFIX,hotnudegirls.net
   - DOMAIN-SUFFIX,hotoctopuss.com
@@ -7097,7 +7151,6 @@ payload:
   - DOMAIN-SUFFIX,hotscopes.click
   - DOMAIN-SUFFIX,hotscopes.io
   - DOMAIN-SUFFIX,hotscopes.net
-  - DOMAIN-SUFFIX,hotscopes.org
   - DOMAIN-SUFFIX,hotsex.tv
   - DOMAIN-SUFFIX,hotsexstory.xyz
   - DOMAIN-SUFFIX,hotshemaletube.com
@@ -7140,7 +7193,6 @@ payload:
   - DOMAIN-SUFFIX,houseofgord.com
   - DOMAIN-SUFFIX,housewifepics.com
   - DOMAIN-SUFFIX,hpyjmp.com
-  - DOMAIN-SUFFIX,hq-gayporn.com
   - DOMAIN-SUFFIX,hq-hentai.net
   - DOMAIN-SUFFIX,hq-sex-tube.com
   - DOMAIN-SUFFIX,hq-teens.com
@@ -7170,7 +7222,6 @@ payload:
   - DOMAIN-SUFFIX,hqhentai.online
   - DOMAIN-SUFFIX,hqhole.com
   - DOMAIN-SUFFIX,hqhoney.tv
-  - DOMAIN-SUFFIX,hqjap.com
   - DOMAIN-SUFFIX,hqjaps.com
   - DOMAIN-SUFFIX,hqkit.com
   - DOMAIN-SUFFIX,hqmaturepussy.com
@@ -7188,7 +7239,6 @@ payload:
   - DOMAIN-SUFFIX,hqpornsearch.com
   - DOMAIN-SUFFIX,hqpornvideos.pro
   - DOMAIN-SUFFIX,hqpornvidz.com
-  - DOMAIN-SUFFIX,hqpussy.com
   - DOMAIN-SUFFIX,hqq.to
   - DOMAIN-SUFFIX,hqq.tv
   - DOMAIN-SUFFIX,hqring.com
@@ -7205,7 +7255,6 @@ payload:
   - DOMAIN-SUFFIX,hqtube.xxx
   - DOMAIN-SUFFIX,hqvintagetube.com
   - DOMAIN-SUFFIX,hqwhale.com
-  - DOMAIN-SUFFIX,hqxxx-movies.com
   - DOMAIN-SUFFIX,hqxxx.com
   - DOMAIN-SUFFIX,hqxxxmovies.com
   - DOMAIN-SUFFIX,hsck.la
@@ -7235,6 +7284,7 @@ payload:
   - DOMAIN-SUFFIX,hubetubex.com
   - DOMAIN-SUFFIX,hubff.com
   - DOMAIN-SUFFIX,hubite.com
+  - DOMAIN-SUFFIX,hubmasa.cyou
   - DOMAIN-SUFFIX,hubmasa.net
   - DOMAIN-SUFFIX,huburbate.com
   - DOMAIN-SUFFIX,hubzter.live
@@ -7306,7 +7356,6 @@ payload:
   - DOMAIN-SUFFIX,icegayporn.com
   - DOMAIN-SUFFIX,icegaytube.tv
   - DOMAIN-SUFFIX,icehentai.com
-  - DOMAIN-SUFFIX,icelafoxxx.net
   - DOMAIN-SUFFIX,iceporn.club
   - DOMAIN-SUFFIX,iceporn.com
   - DOMAIN-SUFFIX,iceporn.net
@@ -7332,7 +7381,6 @@ payload:
   - DOMAIN-SUFFIX,idposter.com
   - DOMAIN-SUFFIX,ierodoules.com
   - DOMAIN-SUFFIX,ifeelmyself.com
-  - DOMAIN-SUFFIX,ifengyue.online
   - DOMAIN-SUFFIX,iflirts.com
   - DOMAIN-SUFFIX,iflix18.com
   - DOMAIN-SUFFIX,ifriends.cam
@@ -7424,8 +7472,10 @@ payload:
   - DOMAIN-SUFFIX,indianhdpornvideos.com
   - DOMAIN-SUFFIX,indianhiddencams.com
   - DOMAIN-SUFFIX,indiankinkygirls.com
+  - DOMAIN-SUFFIX,indianleaks.com
   - DOMAIN-SUFFIX,indianlovexxx.com
   - DOMAIN-SUFFIX,indianlust.mobi
+  - DOMAIN-SUFFIX,indianmms.net
   - DOMAIN-SUFFIX,indianmmssex.com
   - DOMAIN-SUFFIX,indianmomporn.com
   - DOMAIN-SUFFIX,indianofficexxx.com
@@ -7434,9 +7484,11 @@ payload:
   - DOMAIN-SUFFIX,indianporn.site
   - DOMAIN-SUFFIX,indianporn360.com
   - DOMAIN-SUFFIX,indianporn365.xyz
+  - DOMAIN-SUFFIX,indianporna.com
   - DOMAIN-SUFFIX,indianpornana.com
   - DOMAIN-SUFFIX,indianporndude.net
   - DOMAIN-SUFFIX,indianpornfree.com
+  - DOMAIN-SUFFIX,indianpornfun.com
   - DOMAIN-SUFFIX,indianporngirl.io
   - DOMAIN-SUFFIX,indianporngirl.org
   - DOMAIN-SUFFIX,indianpornhindi.com
@@ -7454,6 +7506,7 @@ payload:
   - DOMAIN-SUFFIX,indiansex.click
   - DOMAIN-SUFFIX,indiansexbar.com
   - DOMAIN-SUFFIX,indiansexbar.mobi
+  - DOMAIN-SUFFIX,indiansexclips.info
   - DOMAIN-SUFFIX,indiansexmms.co
   - DOMAIN-SUFFIX,indiansexmovies.one
   - DOMAIN-SUFFIX,indiansexmovies.pro
@@ -7464,11 +7517,13 @@ payload:
   - DOMAIN-SUFFIX,indiansexvideo.xyz
   - DOMAIN-SUFFIX,indiantubexxx.net
   - DOMAIN-SUFFIX,indianurduporn.com
+  - DOMAIN-SUFFIX,indianxporn.net
   - DOMAIN-SUFFIX,indianxtubes.com
   - DOMAIN-SUFFIX,indianxxx.guru
   - DOMAIN-SUFFIX,indianxxx.rodeo
   - DOMAIN-SUFFIX,indianxxx.vip
   - DOMAIN-SUFFIX,indianxxx.xyz
+  - DOMAIN-SUFFIX,indianxxx365.com
   - DOMAIN-SUFFIX,indianxxxbf.com
   - DOMAIN-SUFFIX,indianxxxhq.com
   - DOMAIN-SUFFIX,indianxxxtube.link
@@ -7486,6 +7541,7 @@ payload:
   - DOMAIN-SUFFIX,indo18.tv
   - DOMAIN-SUFFIX,indo18.watch
   - DOMAIN-SUFFIX,indoav.com
+  - DOMAIN-SUFFIX,indoav.shop
   - DOMAIN-SUFFIX,indoav.tokyo
   - DOMAIN-SUFFIX,indoavku.com
   - DOMAIN-SUFFIX,indobocil.com
@@ -7588,11 +7644,13 @@ payload:
   - DOMAIN-SUFFIX,isexsex.com
   - DOMAIN-SUFFIX,ishotmyself.nl
   - DOMAIN-SUFFIX,ishugui.com
+  - DOMAIN-SUFFIX,isisfashionawards.com
   - DOMAIN-SUFFIX,isitmaal.com
   - DOMAIN-SUFFIX,island-freaks.com
   - DOMAIN-SUFFIX,island-of-pleasure.site
   - DOMAIN-SUFFIX,islive.nl
   - DOMAIN-SUFFIX,israel-lady.co.il
+  - DOMAIN-SUFFIX,istoriestouerwta.com
   - DOMAIN-SUFFIX,istripper.com
   - DOMAIN-SUFFIX,itaeromanga.com
   - DOMAIN-SUFFIX,itamilchat.com
@@ -7606,7 +7664,6 @@ payload:
   - DOMAIN-SUFFIX,itsmyfetish.com
   - DOMAIN-SUFFIX,itspov.com
   - DOMAIN-SUFFIX,itsrealamateurs.com
-  - DOMAIN-SUFFIX,ittrenz.com
   - DOMAIN-SUFFIX,ivseek.com
   - DOMAIN-SUFFIX,ivysociete.com
   - DOMAIN-SUFFIX,iw01.xyz
@@ -7627,9 +7684,9 @@ payload:
   - DOMAIN-SUFFIX,ixxx.com
   - DOMAIN-SUFFIX,ixxx.pro
   - DOMAIN-SUFFIX,ixxx.red
+  - DOMAIN-SUFFIX,ixxx.sex
   - DOMAIN-SUFFIX,ixxx.video
   - DOMAIN-SUFFIX,ixxx4.com
-  - DOMAIN-SUFFIX,iyaerocomic.com
   - DOMAIN-SUFFIX,iyalc.com
   - DOMAIN-SUFFIX,iyot.cx
   - DOMAIN-SUFFIX,iyoteen.net
@@ -7648,7 +7705,6 @@ payload:
   - DOMAIN-SUFFIX,jablex.com
   - DOMAIN-SUFFIX,jabolvids.co
   - DOMAIN-SUFFIX,jackandjilladult.com
-  - DOMAIN-SUFFIX,jackoffkit.com
   - DOMAIN-SUFFIX,jackpotcity.co.za
   - DOMAIN-SUFFIX,jacksonpollock.org
   - DOMAIN-SUFFIX,jacquieetmichel.net
@@ -7661,6 +7717,7 @@ payload:
   - DOMAIN-SUFFIX,jakolman.com
   - DOMAIN-SUFFIX,jalap.ru
   - DOMAIN-SUFFIX,jambulmemek.digital
+  - DOMAIN-SUFFIX,jamopo.com
   - DOMAIN-SUFFIX,janetcams.com
   - DOMAIN-SUFFIX,jap.mom
   - DOMAIN-SUFFIX,japan-free.com
@@ -7728,7 +7785,6 @@ payload:
   - DOMAIN-SUFFIX,japteenx.com
   - DOMAIN-SUFFIX,jaquemateateos.com
   - DOMAIN-SUFFIX,jasmin.com
-  - DOMAIN-SUFFIX,jasminchat.net
   - DOMAIN-SUFFIX,jaststore.com
   - DOMAIN-SUFFIX,jastusa.com
   - DOMAIN-SUFFIX,jav-angel.net
@@ -7746,6 +7802,7 @@ payload:
   - DOMAIN-SUFFIX,jav.homes
   - DOMAIN-SUFFIX,jav.ninja
   - DOMAIN-SUFFIX,jav.place
+  - DOMAIN-SUFFIX,jav.pw
   - DOMAIN-SUFFIX,jav.rodeo
   - DOMAIN-SUFFIX,jav.sb
   - DOMAIN-SUFFIX,jav.si
@@ -7777,6 +7834,7 @@ payload:
   - DOMAIN-SUFFIX,javboys.com
   - DOMAIN-SUFFIX,javboys.net
   - DOMAIN-SUFFIX,javboys.tv
+  - DOMAIN-SUFFIX,javboys69.com
   - DOMAIN-SUFFIX,javbraze.com
   - DOMAIN-SUFFIX,javbunny.com
   - DOMAIN-SUFFIX,javbus.com
@@ -7790,6 +7848,7 @@ payload:
   - DOMAIN-SUFFIX,javcock.com
   - DOMAIN-SUFFIX,javcoco.net
   - DOMAIN-SUFFIX,javcode.net
+  - DOMAIN-SUFFIX,javcomix.org
   - DOMAIN-SUFFIX,javct.net
   - DOMAIN-SUFFIX,javcup.com
   - DOMAIN-SUFFIX,javd.me
@@ -7870,6 +7929,7 @@ payload:
   - DOMAIN-SUFFIX,javichuparadise.com
   - DOMAIN-SUFFIX,javideo.net
   - DOMAIN-SUFFIX,javidol.org
+  - DOMAIN-SUFFIX,javindie.com
   - DOMAIN-SUFFIX,javindo.dev
   - DOMAIN-SUFFIX,javip.net
   - DOMAIN-SUFFIX,javjunkies.org
@@ -7921,6 +7981,7 @@ payload:
   - DOMAIN-SUFFIX,javorb.com
   - DOMAIN-SUFFIX,javovo.net
   - DOMAIN-SUFFIX,javpapi.com
+  - DOMAIN-SUFFIX,javphude.one
   - DOMAIN-SUFFIX,javphude.vip
   - DOMAIN-SUFFIX,javplay.pro
   - DOMAIN-SUFFIX,javplayer.org
@@ -7964,6 +8025,7 @@ payload:
   - DOMAIN-SUFFIX,javstreaming.name
   - DOMAIN-SUFFIX,javsub.xyz
   - DOMAIN-SUFFIX,javsubbed.net
+  - DOMAIN-SUFFIX,javsubespanol.com
   - DOMAIN-SUFFIX,javsubid.bar
   - DOMAIN-SUFFIX,javsubid.cv
   - DOMAIN-SUFFIX,javsubid.cx
@@ -7975,11 +8037,15 @@ payload:
   - DOMAIN-SUFFIX,javsubindo.com
   - DOMAIN-SUFFIX,javsubindo.life
   - DOMAIN-SUFFIX,javsubindo.video
+  - DOMAIN-SUFFIX,javsubs.pro
+  - DOMAIN-SUFFIX,javsubs.sbs
+  - DOMAIN-SUFFIX,javsubs.vip
   - DOMAIN-SUFFIX,javsubtitled.com
   - DOMAIN-SUFFIX,javsuka.com
   - DOMAIN-SUFFIX,javsusu.com
   - DOMAIN-SUFFIX,javsutra.com
   - DOMAIN-SUFFIX,javteen.net
+  - DOMAIN-SUFFIX,javteen.vip
   - DOMAIN-SUFFIX,javthonglor.cc
   - DOMAIN-SUFFIX,javtiful.blog
   - DOMAIN-SUFFIX,javtiful.com
@@ -7997,6 +8063,7 @@ payload:
   - DOMAIN-SUFFIX,javtube.pro
   - DOMAIN-SUFFIX,javtune.com
   - DOMAIN-SUFFIX,javty.com
+  - DOMAIN-SUFFIX,javuhuy.xyz
   - DOMAIN-SUFFIX,javunitad2.com
   - DOMAIN-SUFFIX,javvideoporn.com
   - DOMAIN-SUFFIX,javvip.blog
@@ -8014,7 +8081,6 @@ payload:
   - DOMAIN-SUFFIX,javyed.org
   - DOMAIN-SUFFIX,javym.net
   - DOMAIN-SUFFIX,javynow.com
-  - DOMAIN-SUFFIX,jayspov.net
   - DOMAIN-SUFFIX,jbdsm.com
   - DOMAIN-SUFFIX,jbescort2u.net
   - DOMAIN-SUFFIX,jbgirlescorts02.net
@@ -8050,7 +8116,6 @@ payload:
   - DOMAIN-SUFFIX,jerkmatelive.org
   - DOMAIN-SUFFIX,jerkofftocelebs.com
   - DOMAIN-SUFFIX,jerkrk.com
-  - DOMAIN-SUFFIX,jerkroom.com
   - DOMAIN-SUFFIX,jerkroulette.com
   - DOMAIN-SUFFIX,jerkset.com
   - DOMAIN-SUFFIX,jerkwell.com
@@ -8070,6 +8135,7 @@ payload:
   - DOMAIN-SUFFIX,jilhub.info
   - DOMAIN-SUFFIX,jilhub.net
   - DOMAIN-SUFFIX,jilhub.org
+  - DOMAIN-SUFFIX,jilhublk.com
   - DOMAIN-SUFFIX,jilkatha.com
   - DOMAIN-SUFFIX,jimmyjane.com
   - DOMAIN-SUFFIX,jinglecams.com
@@ -8147,6 +8213,7 @@ payload:
   - DOMAIN-SUFFIX,jpmilfs.com
   - DOMAIN-SUFFIX,jpsex-xxx.com
   - DOMAIN-SUFFIX,jptt.tv
+  - DOMAIN-SUFFIX,jpvoyeur.cc
   - DOMAIN-SUFFIX,jpvy.org
   - DOMAIN-SUFFIX,jrants.com
   - DOMAIN-SUFFIX,jstv50.cc
@@ -8212,6 +8279,7 @@ payload:
   - DOMAIN-SUFFIX,k9vidz.com
   - DOMAIN-SUFFIX,kaamdesi.com
   - DOMAIN-SUFFIX,kaamuu.cfd
+  - DOMAIN-SUFFIX,kaamuu.com
   - DOMAIN-SUFFIX,kabinedasnovinhas.com
   - DOMAIN-SUFFIX,kainpepe.net
   - DOMAIN-SUFFIX,kainpopoy.com
@@ -8283,6 +8351,7 @@ payload:
   - DOMAIN-SUFFIX,kantotflix.tv
   - DOMAIN-SUFFIX,kantotin.cam
   - DOMAIN-SUFFIX,kantotin.com
+  - DOMAIN-SUFFIX,kantotin.com.ph
   - DOMAIN-SUFFIX,kantotin.net
   - DOMAIN-SUFFIX,kantotplus.com
   - DOMAIN-SUFFIX,kantotplus.org
@@ -8292,7 +8361,6 @@ payload:
   - DOMAIN-SUFFIX,kanzhun.com
   - DOMAIN-SUFFIX,kaomojiya.org
   - DOMAIN-SUFFIX,kaotic.com
-  - DOMAIN-SUFFIX,kaputik.net
   - DOMAIN-SUFFIX,karamesex.com
   - DOMAIN-SUFFIX,karanje.org
   - DOMAIN-SUFFIX,karikubian.com
@@ -8305,6 +8373,7 @@ payload:
   - DOMAIN-SUFFIX,kashtanka.mobi
   - DOMAIN-SUFFIX,kashtanka.tv
   - DOMAIN-SUFFIX,kashtanka2.com
+  - DOMAIN-SUFFIX,kasicuci7.xyz
   - DOMAIN-SUFFIX,kasiporn.com
   - DOMAIN-SUFFIX,kaskosy.com
   - DOMAIN-SUFFIX,kasurbokep.com
@@ -8341,6 +8410,7 @@ payload:
   - DOMAIN-SUFFIX,kelasmalam.net
   - DOMAIN-SUFFIX,kellymadison.com
   - DOMAIN-SUFFIX,kellymadisonmedia.com
+  - DOMAIN-SUFFIX,kelu.jp
   - DOMAIN-SUFFIX,kemono.party
   - DOMAIN-SUFFIX,kenyaadultblog.com
   - DOMAIN-SUFFIX,kenyanporn.org
@@ -8363,15 +8433,18 @@ payload:
   - DOMAIN-SUFFIX,killtv.me
   - DOMAIN-SUFFIX,kimchi.tv
   - DOMAIN-SUFFIX,kimochi.info
+  - DOMAIN-SUFFIX,kimonoclub.click
   - DOMAIN-SUFFIX,kimootoko.net
   - DOMAIN-SUFFIX,kindgirls.com
   - DOMAIN-SUFFIX,kinesiologasenperu.com
   - DOMAIN-SUFFIX,king-dvd.com
   - DOMAIN-SUFFIX,king2cam.com
   - DOMAIN-SUFFIX,kingbokep.biz
+  - DOMAIN-SUFFIX,kingbokep.center
   - DOMAIN-SUFFIX,kingbokep.codes
   - DOMAIN-SUFFIX,kingbokep.coffee
   - DOMAIN-SUFFIX,kingbokep.cx
+  - DOMAIN-SUFFIX,kingbokep.directory
   - DOMAIN-SUFFIX,kingbokep.food
   - DOMAIN-SUFFIX,kingbokep.land
   - DOMAIN-SUFFIX,kingbokep.living
@@ -8387,6 +8460,7 @@ payload:
   - DOMAIN-SUFFIX,kingbokepav.com
   - DOMAIN-SUFFIX,kingbokeps.app
   - DOMAIN-SUFFIX,kingbokeptv.com
+  - DOMAIN-SUFFIX,kingbokeptv.today
   - DOMAIN-SUFFIX,kingbokepviral.com
   - DOMAIN-SUFFIX,kingcomix.com
   - DOMAIN-SUFFIX,kinghost.com
@@ -8426,11 +8500,11 @@ payload:
   - DOMAIN-SUFFIX,kitty-kats.net
   - DOMAIN-SUFFIX,kittyads.com
   - DOMAIN-SUFFIX,kittykawai.com
-  - DOMAIN-SUFFIX,kittypornvideos.online
   - DOMAIN-SUFFIX,kittysplanet.com
   - DOMAIN-SUFFIX,kitwanks.com
   - DOMAIN-SUFFIX,kiyowayxxx.com
   - DOMAIN-SUFFIX,kk275.com
+  - DOMAIN-SUFFIX,kk664.com
   - DOMAIN-SUFFIX,kk697.com
   - DOMAIN-SUFFIX,kk795.com
   - DOMAIN-SUFFIX,kk829.com
@@ -8448,6 +8522,7 @@ payload:
   - DOMAIN-SUFFIX,knights-visual.com
   - DOMAIN-SUFFIX,knockporn.com
   - DOMAIN-SUFFIX,kobiiys.com
+  - DOMAIN-SUFFIX,kocaeliyiseyret.com
   - DOMAIN-SUFFIX,kodebokep.com
   - DOMAIN-SUFFIX,koideneuf.com
   - DOMAIN-SUFFIX,kokaqueen.com
@@ -8567,7 +8642,6 @@ payload:
   - DOMAIN-SUFFIX,ladyxena.com
   - DOMAIN-SUFFIX,lafranceapoil.com
   - DOMAIN-SUFFIX,laidhub.com
-  - DOMAIN-SUFFIX,laiporn.com
   - DOMAIN-SUFFIX,laisd.com
   - DOMAIN-SUFFIX,lala49.org
   - DOMAIN-SUFFIX,lalamasa.com
@@ -8611,7 +8685,6 @@ payload:
   - DOMAIN-SUFFIX,laymydate.com
   - DOMAIN-SUFFIX,lazycat.net
   - DOMAIN-SUFFIX,lazymike.com
-  - DOMAIN-SUFFIX,lbapi9.com
   - DOMAIN-SUFFIX,lbjx9.com
   - DOMAIN-SUFFIX,lbor68.com
   - DOMAIN-SUFFIX,lbtube.com
@@ -8639,7 +8712,6 @@ payload:
   - DOMAIN-SUFFIX,leakporner.com
   - DOMAIN-SUFFIX,leakporner.org
   - DOMAIN-SUFFIX,leakporntubi.net
-  - DOMAIN-SUFFIX,leaks.gallery
   - DOMAIN-SUFFIX,leaks4fap.com
   - DOMAIN-SUFFIX,leaksdude.com
   - DOMAIN-SUFFIX,leakshaven.com
@@ -8682,7 +8754,6 @@ payload:
   - DOMAIN-SUFFIX,lenkino.adult
   - DOMAIN-SUFFIX,lenkino.love
   - DOMAIN-SUFFIX,lenlutsex.net
-  - DOMAIN-SUFFIX,lenporno.bet
   - DOMAIN-SUFFIX,lenporno.live
   - DOMAIN-SUFFIX,lenporno.net
   - DOMAIN-SUFFIX,lenporno.page
@@ -8707,7 +8778,6 @@ payload:
   - DOMAIN-SUFFIX,lesbianporn8.net
   - DOMAIN-SUFFIX,lesbianporntop.com
   - DOMAIN-SUFFIX,lesbianpornvideos.com
-  - DOMAIN-SUFFIX,lesbiansex-tube.com
   - DOMAIN-SUFFIX,lesbianstate.com
   - DOMAIN-SUFFIX,lesbianunlimited.com
   - DOMAIN-SUFFIX,lesbianwishes.com
@@ -8745,6 +8815,7 @@ payload:
   - DOMAIN-SUFFIX,lgbt-porn.cfd
   - DOMAIN-SUFFIX,lhentai.com
   - DOMAIN-SUFFIX,liberator.com
+  - DOMAIN-SUFFIX,libertinelle.com
   - DOMAIN-SUFFIX,libirae.com
   - DOMAIN-SUFFIX,libog-stories.com
   - DOMAIN-SUFFIX,liboggirls.net
@@ -8893,7 +8964,6 @@ payload:
   - DOMAIN-SUFFIX,lolsex.eu
   - DOMAIN-SUFFIX,lon69.com
   - DOMAIN-SUFFIX,lon69.net
-  - DOMAIN-SUFFIX,londoninsider.org.uk
   - DOMAIN-SUFFIX,londonsexrelax.com
   - DOMAIN-SUFFIX,lonefun.com
   - DOMAIN-SUFFIX,longbdsmtube.com
@@ -8905,7 +8975,6 @@ payload:
   - DOMAIN-SUFFIX,lonto18.com
   - DOMAIN-SUFFIX,lookatvintage.com
   - DOMAIN-SUFFIX,loopcams.com
-  - DOMAIN-SUFFIX,lootedpinay.cc
   - DOMAIN-SUFFIX,lootedpinay.com
   - DOMAIN-SUFFIX,lootedpinay.ph
   - DOMAIN-SUFFIX,looti.net
@@ -8951,6 +9020,7 @@ payload:
   - DOMAIN-SUFFIX,lovingsiren.com
   - DOMAIN-SUFFIX,lovix.ai
   - DOMAIN-SUFFIX,lowideck.xyz
+  - DOMAIN-SUFFIX,lporn.club
   - DOMAIN-SUFFIX,lpsg.com
   - DOMAIN-SUFFIX,lrts.me
   - DOMAIN-SUFFIX,lsl.com
@@ -8974,6 +9044,7 @@ payload:
   - DOMAIN-SUFFIX,lushpalace.com
   - DOMAIN-SUFFIX,lushstories.com
   - DOMAIN-SUFFIX,lust-goddess.com
+  - DOMAIN-SUFFIX,lustage.com
   - DOMAIN-SUFFIX,lustchat.com
   - DOMAIN-SUFFIX,lustcinema.com
   - DOMAIN-SUFFIX,lustcock.com
@@ -9006,6 +9077,7 @@ payload:
   - DOMAIN-SUFFIX,lusychat.ai
   - DOMAIN-SUFFIX,luticlip.com
   - DOMAIN-SUFFIX,luvi.fans
+  - DOMAIN-SUFFIX,luxegrante.com
   - DOMAIN-SUFFIX,luxevorahub.com
   - DOMAIN-SUFFIX,luxioflash.com
   - DOMAIN-SUFFIX,luxuretv.com
@@ -9050,8 +9122,8 @@ payload:
   - DOMAIN-SUFFIX,madcheddar.net
   - DOMAIN-SUFFIX,madchensex.com
   - DOMAIN-SUFFIX,made.porn
-  - DOMAIN-SUFFIX,madenter.com
   - DOMAIN-SUFFIX,madgaysex.com
+  - DOMAIN-SUFFIX,madisonflame.skin
   - DOMAIN-SUFFIX,madnessporn.com
   - DOMAIN-SUFFIX,madou.club
   - DOMAIN-SUFFIX,madou.io
@@ -9147,16 +9219,17 @@ payload:
   - DOMAIN-SUFFIX,mamachki.info
   - DOMAIN-SUFFIX,mamacitaz.com
   - DOMAIN-SUFFIX,mamagyix.com
+  - DOMAIN-SUFFIX,mamaporno.org
   - DOMAIN-SUFFIX,mamasitasx.com
+  - DOMAIN-SUFFIX,mamaviral.wiki
   - DOMAIN-SUFFIX,mamibokep.com
   - DOMAIN-SUFFIX,mamiztube.com
+  - DOMAIN-SUFFIX,mamki.cc
   - DOMAIN-SUFFIX,mamounaki.cam
-  - DOMAIN-SUFFIX,managershare.com
   - DOMAIN-SUFFIX,manavgatcokescort.com
   - DOMAIN-SUFFIX,manavgatucuzescort.com
   - DOMAIN-SUFFIX,mandiriqq.space
   - DOMAIN-SUFFIX,mandrilltube.com
-  - DOMAIN-SUFFIX,manga1.org
   - DOMAIN-SUFFIX,manga18.club
   - DOMAIN-SUFFIX,manga18.me
   - DOMAIN-SUFFIX,manga18fx.com
@@ -9188,7 +9261,6 @@ payload:
   - DOMAIN-SUFFIX,manhwa18.cc
   - DOMAIN-SUFFIX,manhwa18.com
   - DOMAIN-SUFFIX,manhwa18.net
-  - DOMAIN-SUFFIX,manhwa68.com
   - DOMAIN-SUFFIX,manhwabuddy.com
   - DOMAIN-SUFFIX,manhwaclub.net
   - DOMAIN-SUFFIX,manhwaddict.com
@@ -9202,7 +9274,6 @@ payload:
   - DOMAIN-SUFFIX,manhwass.lat
   - DOMAIN-SUFFIX,manhwatoon.me
   - DOMAIN-SUFFIX,manhwaus.net
-  - DOMAIN-SUFFIX,maniacpass.com
   - DOMAIN-SUFFIX,maniacture.com
   - DOMAIN-SUFFIX,mankist.com
   - DOMAIN-SUFFIX,manko.fun
@@ -9211,7 +9282,6 @@ payload:
   - DOMAIN-SUFFIX,manplace.com
   - DOMAIN-SUFFIX,manporn.xxx
   - DOMAIN-SUFFIX,mansurfer.com
-  - DOMAIN-SUFFIX,mansurfer.live
   - DOMAIN-SUFFIX,mantap88.me
   - DOMAIN-SUFFIX,mantep.me
   - DOMAIN-SUFFIX,manurefetish.com
@@ -9262,6 +9332,7 @@ payload:
   - DOMAIN-SUFFIX,masalaseen.net.im
   - DOMAIN-SUFFIX,masalokuyorum.com
   - DOMAIN-SUFFIX,masaporn.art
+  - DOMAIN-SUFFIX,masaporn.cfd
   - DOMAIN-SUFFIX,masaporn2.com
   - DOMAIN-SUFFIX,masrix.com
   - DOMAIN-SUFFIX,massagerepublic.com
@@ -9329,7 +9400,6 @@ payload:
   - DOMAIN-SUFFIX,matureladiespics.com
   - DOMAIN-SUFFIX,matureladiespictures.com
   - DOMAIN-SUFFIX,maturemeetings.com
-  - DOMAIN-SUFFIX,maturemilfspics.com
   - DOMAIN-SUFFIX,maturemina.com
   - DOMAIN-SUFFIX,maturemoms.tv
   - DOMAIN-SUFFIX,maturenearby.com
@@ -9393,7 +9463,6 @@ payload:
   - DOMAIN-SUFFIX,mavrtracktor.com
   - DOMAIN-SUFFIX,max-hardcore.com
   - DOMAIN-SUFFIX,max.porn
-  - DOMAIN-SUFFIX,maxbolts.com
   - DOMAIN-SUFFIX,maxboobs.com
   - DOMAIN-SUFFIX,maxgat.com
   - DOMAIN-SUFFIX,maxhares.com
@@ -9550,7 +9619,6 @@ payload:
   - DOMAIN-SUFFIX,mihentai.net
   - DOMAIN-SUFFIX,mikebigdick.com
   - DOMAIN-SUFFIX,mikuclub.win
-  - DOMAIN-SUFFIX,mikuclub.work
   - DOMAIN-SUFFIX,mikuporn.com
   - DOMAIN-SUFFIX,milacams.com
   - DOMAIN-SUFFIX,milenka.cz
@@ -9563,7 +9631,6 @@ payload:
   - DOMAIN-SUFFIX,milf.vip
   - DOMAIN-SUFFIX,milf33.com
   - DOMAIN-SUFFIX,milfanaltube.com
-  - DOMAIN-SUFFIX,milfanimaltube.fun
   - DOMAIN-SUFFIX,milfarea.com
   - DOMAIN-SUFFIX,milfat.com
   - DOMAIN-SUFFIX,milfbank.com
@@ -9572,6 +9639,7 @@ payload:
   - DOMAIN-SUFFIX,milfcam24.com
   - DOMAIN-SUFFIX,milfcaps.com
   - DOMAIN-SUFFIX,milfcentral.com
+  - DOMAIN-SUFFIX,milfcerca.it
   - DOMAIN-SUFFIX,milfcommunity.com
   - DOMAIN-SUFFIX,milfcum.click
   - DOMAIN-SUFFIX,milfed.com
@@ -9619,6 +9687,7 @@ payload:
   - DOMAIN-SUFFIX,mimpibasah.baby
   - DOMAIN-SUFFIX,minao-cl.com
   - DOMAIN-SUFFIX,minasdivinas.com
+  - DOMAIN-SUFFIX,minbokep.org
   - DOMAIN-SUFFIX,minet.club
   - DOMAIN-SUFFIX,mingky9.com
   - DOMAIN-SUFFIX,mingtuiw.com
@@ -9637,8 +9706,10 @@ payload:
   - DOMAIN-SUFFIX,mirporeva.com
   - DOMAIN-SUFFIX,mirsexy.com
   - DOMAIN-SUFFIX,misai8.co
+  - DOMAIN-SUFFIX,miss-av-hot.com
   - DOMAIN-SUFFIX,miss-av-new.com
   - DOMAIN-SUFFIX,miss148.com
+  - DOMAIN-SUFFIX,missav-123.com
   - DOMAIN-SUFFIX,missav-ok.com
   - DOMAIN-SUFFIX,missav.ai
   - DOMAIN-SUFFIX,missav.app
@@ -9693,6 +9764,7 @@ payload:
   - DOMAIN-SUFFIX,mm-cg.com
   - DOMAIN-SUFFIX,mm520888.com
   - DOMAIN-SUFFIX,mmaaxx.com
+  - DOMAIN-SUFFIX,mmdhub.net
   - DOMAIN-SUFFIX,mmhdhub.com
   - DOMAIN-SUFFIX,mmlovetv.com
   - DOMAIN-SUFFIX,mmm100.com
@@ -9703,6 +9775,7 @@ payload:
   - DOMAIN-SUFFIX,mmsbaba.com.im
   - DOMAIN-SUFFIX,mmsbaba.fit
   - DOMAIN-SUFFIX,mmsbaba.homes
+  - DOMAIN-SUFFIX,mmsbaba.net
   - DOMAIN-SUFFIX,mmsbaba.vip
   - DOMAIN-SUFFIX,mmsbaba2.com
   - DOMAIN-SUFFIX,mmsbabes.com
@@ -9781,7 +9854,6 @@ payload:
   - DOMAIN-SUFFIX,moistsex.com
   - DOMAIN-SUFFIX,mojamilfka.sk
   - DOMAIN-SUFFIX,mojovids.com
-  - DOMAIN-SUFFIX,mom-of-porn.com
   - DOMAIN-SUFFIX,mom-sex-website.com
   - DOMAIN-SUFFIX,mom09.com
   - DOMAIN-SUFFIX,mom2fuck.com
@@ -9792,6 +9864,7 @@ payload:
   - DOMAIN-SUFFIX,momboy.love
   - DOMAIN-SUFFIX,mombunny.com
   - DOMAIN-SUFFIX,momcomesfirst.com
+  - DOMAIN-SUFFIX,momenbercanda.store
   - DOMAIN-SUFFIX,momfuckedhard.com
   - DOMAIN-SUFFIX,momlover.com
   - DOMAIN-SUFFIX,mommyfuckers.com
@@ -9837,6 +9910,7 @@ payload:
   - DOMAIN-SUFFIX,monsnode.com
   - DOMAIN-SUFFIX,monstercock.info
   - DOMAIN-SUFFIX,monstercockland.com
+  - DOMAIN-SUFFIX,monsterfap.com
   - DOMAIN-SUFFIX,monsterwhitecock.com
   - DOMAIN-SUFFIX,moonbrick.com
   - DOMAIN-SUFFIX,moonlitquay.com
@@ -9854,7 +9928,6 @@ payload:
   - DOMAIN-SUFFIX,morritastube.com
   - DOMAIN-SUFFIX,morritasxxx.com
   - DOMAIN-SUFFIX,moscarossa.biz
-  - DOMAIN-SUFFIX,mota.ru
   - DOMAIN-SUFFIX,motherless.com
   - DOMAIN-SUFFIX,motherless.pro
   - DOMAIN-SUFFIX,motherme.xxx
@@ -9900,6 +9973,7 @@ payload:
   - DOMAIN-SUFFIX,mrhankeystoys.com
   - DOMAIN-SUFFIX,mrjav.net
   - DOMAIN-SUFFIX,mrldoll.com
+  - DOMAIN-SUFFIX,mrlucky88.fun
   - DOMAIN-SUFFIX,mrluckypov.com
   - DOMAIN-SUFFIX,mrman.com
   - DOMAIN-SUFFIX,mrporngeek.com
@@ -9914,6 +9988,7 @@ payload:
   - DOMAIN-SUFFIX,msgp.webcam
   - DOMAIN-SUFFIX,msstatic.com
   - DOMAIN-SUFFIX,mt33.co
+  - DOMAIN-SUFFIX,mtcang.com
   - DOMAIN-SUFFIX,mtcompact.org
   - DOMAIN-SUFFIX,mtmt123.com
   - DOMAIN-SUFFIX,mtree.com
@@ -9936,6 +10011,7 @@ payload:
   - DOMAIN-SUFFIX,mult34.com
   - DOMAIN-SUFFIX,multporn.com
   - DOMAIN-SUFFIX,multporn.net
+  - DOMAIN-SUFFIX,mundohentai.blog
   - DOMAIN-SUFFIX,mundohentaioficial.com
   - DOMAIN-SUFFIX,mundomais.com.br
   - DOMAIN-SUFFIX,mundopack-tv.com
@@ -9951,6 +10027,7 @@ payload:
   - DOMAIN-SUFFIX,mutva-2bkt6x.xyz
   - DOMAIN-SUFFIX,mutva-4nq9zj.xyz
   - DOMAIN-SUFFIX,mutva-6kz9vm.xyz
+  - DOMAIN-SUFFIX,mutva-m7y3pf.xyz
   - DOMAIN-SUFFIX,mutva-w5h8qr.xyz
   - DOMAIN-SUFFIX,muy-porno.com
   - DOMAIN-SUFFIX,muycerdas.xxx
@@ -9995,6 +10072,7 @@ payload:
   - DOMAIN-SUFFIX,mydesi.cam
   - DOMAIN-SUFFIX,mydesi.chat
   - DOMAIN-SUFFIX,mydesi.com.co
+  - DOMAIN-SUFFIX,mydesi.diy
   - DOMAIN-SUFFIX,mydesi.fans
   - DOMAIN-SUFFIX,mydesi.hair
   - DOMAIN-SUFFIX,mydesi.lol
@@ -10027,6 +10105,7 @@ payload:
   - DOMAIN-SUFFIX,mydirtyhobby.com
   - DOMAIN-SUFFIX,mydirtyhobby.de
   - DOMAIN-SUFFIX,mydirtysexcam.com
+  - DOMAIN-SUFFIX,mydogcum.com
   - DOMAIN-SUFFIX,mydreamcompanion.com
   - DOMAIN-SUFFIX,myfakedude.com
   - DOMAIN-SUFFIX,myfamilypies.com
@@ -10081,7 +10160,6 @@ payload:
   - DOMAIN-SUFFIX,mypmates.club
   - DOMAIN-SUFFIX,myporn.club
   - DOMAIN-SUFFIX,myporn.tube
-  - DOMAIN-SUFFIX,mypornbible.com
   - DOMAIN-SUFFIX,mypornerleak.com
   - DOMAIN-SUFFIX,mypornhere.com
   - DOMAIN-SUFFIX,mypornleak.com
@@ -10116,6 +10194,7 @@ payload:
   - DOMAIN-SUFFIX,mysislovesme.com
   - DOMAIN-SUFFIX,mysistershotfriend.com
   - DOMAIN-SUFFIX,myspicyvanilla.com
+  - DOMAIN-SUFFIX,myspin88.com
   - DOMAIN-SUFFIX,myspree.club
   - DOMAIN-SUFFIX,mystore.in
   - DOMAIN-SUFFIX,mysweetvickie.com
@@ -10182,7 +10261,6 @@ payload:
   - DOMAIN-SUFFIX,nakedgirls.xxx
   - DOMAIN-SUFFIX,nakedgirlsfans.com
   - DOMAIN-SUFFIX,nakedgirlsroom.com
-  - DOMAIN-SUFFIX,nakedgrannyphotos.com
   - DOMAIN-SUFFIX,nakedhairycunts.com
   - DOMAIN-SUFFIX,nakedmates.com
   - DOMAIN-SUFFIX,nakedmaturephotos.com
@@ -10260,6 +10338,7 @@ payload:
   - DOMAIN-SUFFIX,naughtywomenpics.com
   - DOMAIN-SUFFIX,naughtyza.co.za
   - DOMAIN-SUFFIX,navratdoreality.cz
+  - DOMAIN-SUFFIX,naykhub.com
   - DOMAIN-SUFFIX,nc17burma.com
   - DOMAIN-SUFFIX,ncsfreedom.org
   - DOMAIN-SUFFIX,neandertallica.net
@@ -10279,6 +10358,7 @@ payload:
   - DOMAIN-SUFFIX,negoto.com
   - DOMAIN-SUFFIX,negozioxporn.com
   - DOMAIN-SUFFIX,neighborhoodaffairs.com
+  - DOMAIN-SUFFIX,neighborswhoplay.com
   - DOMAIN-SUFFIX,neighborswithsecrets.com
   - DOMAIN-SUFFIX,nekopoi.care
   - DOMAIN-SUFFIX,nekopoi.click
@@ -10325,6 +10405,7 @@ payload:
   - DOMAIN-SUFFIX,nevyda.com
   - DOMAIN-SUFFIX,new-3lunch.net
   - DOMAIN-SUFFIX,new-asianporn.com
+  - DOMAIN-SUFFIX,new-bokep.com
   - DOMAIN-SUFFIX,new-matureporn.com
   - DOMAIN-SUFFIX,new-porn.video
   - DOMAIN-SUFFIX,new-pornmovies.com
@@ -10372,7 +10453,6 @@ payload:
   - DOMAIN-SUFFIX,newsensations.com
   - DOMAIN-SUFFIX,newsexfree.com
   - DOMAIN-SUFFIX,newsexstory.com
-  - DOMAIN-SUFFIX,newsexwap.com
   - DOMAIN-SUFFIX,newshemaletube.com
   - DOMAIN-SUFFIX,newvideossex.com
   - DOMAIN-SUFFIX,newxh.blog
@@ -10487,6 +10567,7 @@ payload:
   - DOMAIN-SUFFIX,norwex.com
   - DOMAIN-SUFFIX,nosexo.com
   - DOMAIN-SUFFIX,nosigilo.net
+  - DOMAIN-SUFFIX,noslibertines.co
   - DOMAIN-SUFFIX,noslibertines.com
   - DOMAIN-SUFFIX,nostringsattached.com
   - DOMAIN-SUFFIX,not.fans
@@ -10511,6 +10592,7 @@ payload:
   - DOMAIN-SUFFIX,novinhasnuas.com
   - DOMAIN-SUFFIX,novinhaspelada.com
   - DOMAIN-SUFFIX,novinhaspornoxxx.com
+  - DOMAIN-SUFFIX,novinhasprime.com.br
   - DOMAIN-SUFFIX,novoboobs.com
   - DOMAIN-SUFFIX,novoglam.com
   - DOMAIN-SUFFIX,novohot.com
@@ -10548,7 +10630,6 @@ payload:
   - DOMAIN-SUFFIX,nubiles-porn.com
   - DOMAIN-SUFFIX,nubiles.net
   - DOMAIN-SUFFIX,nud8.com
-  - DOMAIN-SUFFIX,nudbay.com
   - DOMAIN-SUFFIX,nude-and-famous.com
   - DOMAIN-SUFFIX,nude-beach-sex.com
   - DOMAIN-SUFFIX,nude-beauty.net
@@ -10618,6 +10699,7 @@ payload:
   - DOMAIN-SUFFIX,nudevista.es
   - DOMAIN-SUFFIX,nudevista.it
   - DOMAIN-SUFFIX,nudevista.net
+  - DOMAIN-SUFFIX,nudevista.nl
   - DOMAIN-SUFFIX,nudevista.tv
   - DOMAIN-SUFFIX,nudevista.tw
   - DOMAIN-SUFFIX,nudeweb.com
@@ -10769,8 +10851,8 @@ payload:
   - DOMAIN-SUFFIX,oloboards.com
   - DOMAIN-SUFFIX,oloxa.blog.br
   - DOMAIN-SUFFIX,omaal63.net
-  - DOMAIN-SUFFIX,omacash.com
   - DOMAIN-SUFFIX,omamaturetube.com
+  - DOMAIN-SUFFIX,omarxnxx.com
   - DOMAIN-SUFFIX,omasex.com
   - DOMAIN-SUFFIX,omasex.tv
   - DOMAIN-SUFFIX,omasexpornos.com
@@ -10801,6 +10883,7 @@ payload:
   - DOMAIN-SUFFIX,onani-daisuki.com
   - DOMAIN-SUFFIX,onanibang.com
   - DOMAIN-SUFFIX,onanistov.net
+  - DOMAIN-SUFFIX,onanthebarbarian.com
   - DOMAIN-SUFFIX,onebackpage.com
   - DOMAIN-SUFFIX,onebangs.com
   - DOMAIN-SUFFIX,onebokep.com
@@ -10870,6 +10953,7 @@ payload:
   - DOMAIN-SUFFIX,onlypics.com
   - DOMAIN-SUFFIX,onlypinay.io
   - DOMAIN-SUFFIX,onlyplayvideos.blog
+  - DOMAIN-SUFFIX,onlyporn.blog
   - DOMAIN-SUFFIX,onlyporn.tube
   - DOMAIN-SUFFIX,onlyputaria.com
   - DOMAIN-SUFFIX,onlyrule34.com
@@ -10883,7 +10967,6 @@ payload:
   - DOMAIN-SUFFIX,onlytik.com
   - DOMAIN-SUFFIX,onlytits.com
   - DOMAIN-SUFFIX,onlytreon.com
-  - DOMAIN-SUFFIX,onlytubeporn.com
   - DOMAIN-SUFFIX,onlyzoo.fans
   - DOMAIN-SUFFIX,onlyzy.com
   - DOMAIN-SUFFIX,onporn.vip
@@ -10944,7 +11027,6 @@ payload:
   - DOMAIN-SUFFIX,orgasmatrix.com
   - DOMAIN-SUFFIX,oriental-fuck.com
   - DOMAIN-SUFFIX,oriental-japanporn.com
-  - DOMAIN-SUFFIX,original-freeporn.com
   - DOMAIN-SUFFIX,orlandohotelfinder.com
   - DOMAIN-SUFFIX,orsm.net
   - DOMAIN-SUFFIX,oscovideos.com
@@ -10989,6 +11071,7 @@ payload:
   - DOMAIN-SUFFIX,packspormega.store
   - DOMAIN-SUFFIX,packzin.com.br
   - DOMAIN-SUFFIX,pacopacomama.com
+  - DOMAIN-SUFFIX,padepokanbokep.com
   - DOMAIN-SUFFIX,padu33mv.com
   - DOMAIN-SUFFIX,pafiporn.com
   - DOMAIN-SUFFIX,pagalmovies.casa
@@ -10998,7 +11081,6 @@ payload:
   - DOMAIN-SUFFIX,pahindot.org
   - DOMAIN-SUFFIX,pahindot.vip
   - DOMAIN-SUFFIX,pai-navi.com
-  - DOMAIN-SUFFIX,painaltube.com
   - DOMAIN-SUFFIX,painfullanal.com
   - DOMAIN-SUFFIX,paipancon.com
   - DOMAIN-SUFFIX,pajatube.com
@@ -11042,7 +11124,6 @@ payload:
   - DOMAIN-SUFFIX,parejas.net
   - DOMAIN-SUFFIX,parenthesesensuelle.com
   - DOMAIN-SUFFIX,parispornmovies.com
-  - DOMAIN-SUFFIX,parkplatzkartei.com
   - DOMAIN-SUFFIX,parni-online.club
   - DOMAIN-SUFFIX,parni.online
   - DOMAIN-SUFFIX,parnionline.com
@@ -11094,10 +11175,8 @@ payload:
   - DOMAIN-SUFFIX,pekob.fyi
   - DOMAIN-SUFFIX,pelisplus.today
   - DOMAIN-SUFFIX,pelotok.net
-  - DOMAIN-SUFFIX,pemersatu.fun
   - DOMAIN-SUFFIX,pemersatu.org
   - DOMAIN-SUFFIX,pemersatu.store
-  - DOMAIN-SUFFIX,pemersatu.top
   - DOMAIN-SUFFIX,pemersatudotfun.com
   - DOMAIN-SUFFIX,pemersatufun.com
   - DOMAIN-SUFFIX,pemersatufun.site
@@ -11164,6 +11243,7 @@ payload:
   - DOMAIN-SUFFIX,phe69.shop
   - DOMAIN-SUFFIX,phetnhau.com
   - DOMAIN-SUFFIX,phevkl.dog
+  - DOMAIN-SUFFIX,phhd.net
   - DOMAIN-SUFFIX,phhua.com
   - DOMAIN-SUFFIX,phichnhau.com
   - DOMAIN-SUFFIX,phim-xlxx.com
@@ -11196,11 +11276,15 @@ payload:
   - DOMAIN-SUFFIX,phimsexchina.vip
   - DOMAIN-SUFFIX,phimsexhay123.net
   - DOMAIN-SUFFIX,phimsexlon.pro
+  - DOMAIN-SUFFIX,phimsexmax-tv.com
   - DOMAIN-SUFFIX,phimsexphude.com
   - DOMAIN-SUFFIX,phimsexsub.cv
   - DOMAIN-SUFFIX,phimsexsub.cyou
+  - DOMAIN-SUFFIX,phimsexsubs.vip
   - DOMAIN-SUFFIX,phimsexsuong3x.net
   - DOMAIN-SUFFIX,phimsextapthe69.com
+  - DOMAIN-SUFFIX,phimsexthailan.vip
+  - DOMAIN-SUFFIX,phimsextop1.vip
   - DOMAIN-SUFFIX,phimsextrungquoc.lol
   - DOMAIN-SUFFIX,phimsextrungquoc.one
   - DOMAIN-SUFFIX,phimsextrungquoc.vip
@@ -11250,11 +11334,13 @@ payload:
   - DOMAIN-SUFFIX,pinay-flix.net
   - DOMAIN-SUFFIX,pinaybang.com
   - DOMAIN-SUFFIX,pinaybold.tv
+  - DOMAIN-SUFFIX,pinayclip.com
   - DOMAIN-SUFFIX,pinaycum.org
   - DOMAIN-SUFFIX,pinaycum.xyz
   - DOMAIN-SUFFIX,pinaycumvids.icu
   - DOMAIN-SUFFIX,pinaycute.tv
   - DOMAIN-SUFFIX,pinayfiles.net
+  - DOMAIN-SUFFIX,pinayflix.click
   - DOMAIN-SUFFIX,pinayflix.es
   - DOMAIN-SUFFIX,pinayflix.now
   - DOMAIN-SUFFIX,pinayflix.plus
@@ -11275,6 +11361,7 @@ payload:
   - DOMAIN-SUFFIX,pinaylulu.cz
   - DOMAIN-SUFFIX,pinayluluvid.lol
   - DOMAIN-SUFFIX,pinaymaal.com
+  - DOMAIN-SUFFIX,pinayone.cc
   - DOMAIN-SUFFIX,pinayot.com
   - DOMAIN-SUFFIX,pinaypekpek.com
   - DOMAIN-SUFFIX,pinaypie.app
@@ -11436,6 +11523,7 @@ payload:
   - DOMAIN-SUFFIX,porm.xxx
   - DOMAIN-SUFFIX,pormyxa.com
   - DOMAIN-SUFFIX,porn
+  - DOMAIN-SUFFIX,porn-arab.net
   - DOMAIN-SUFFIX,porn-beeg.com
   - DOMAIN-SUFFIX,porn-bokep.com
   - DOMAIN-SUFFIX,porn-comic.com
@@ -11460,8 +11548,10 @@ payload:
   - DOMAIN-SUFFIX,porn-th6.com
   - DOMAIN-SUFFIX,porn-thai.org
   - DOMAIN-SUFFIX,porn-video-hd.com
+  - DOMAIN-SUFFIX,porn-video.best
   - DOMAIN-SUFFIX,porn-video.rodeo
   - DOMAIN-SUFFIX,porn-videos.cam
+  - DOMAIN-SUFFIX,porn-videos.net
   - DOMAIN-SUFFIX,porn-videos.rodeo
   - DOMAIN-SUFFIX,porn-vids.net
   - DOMAIN-SUFFIX,porn-w.org
@@ -11482,7 +11572,6 @@ payload:
   - DOMAIN-SUFFIX,porn2018.com
   - DOMAIN-SUFFIX,porn24-7.com
   - DOMAIN-SUFFIX,porn24.tv
-  - DOMAIN-SUFFIX,porn3.tv
   - DOMAIN-SUFFIX,porn300.casa
   - DOMAIN-SUFFIX,porn300.com
   - DOMAIN-SUFFIX,porn300.net
@@ -11495,10 +11584,8 @@ payload:
   - DOMAIN-SUFFIX,porn4e.com
   - DOMAIN-SUFFIX,porn4fans.com
   - DOMAIN-SUFFIX,porn4fap.com
-  - DOMAIN-SUFFIX,porn4k.to
   - DOMAIN-SUFFIX,porn4you.xxx
   - DOMAIN-SUFFIX,porn555.com
-  - DOMAIN-SUFFIX,porn555.me
   - DOMAIN-SUFFIX,porn5xxx.website
   - DOMAIN-SUFFIX,porn62.cc
   - DOMAIN-SUFFIX,porn6tube.com
@@ -11594,6 +11681,7 @@ payload:
   - DOMAIN-SUFFIX,porndd.com
   - DOMAIN-SUFFIX,porndead.online
   - DOMAIN-SUFFIX,porndead.pro
+  - DOMAIN-SUFFIX,porndear.com
   - DOMAIN-SUFFIX,porndeepfake.net
   - DOMAIN-SUFFIX,porndefloration.tv
   - DOMAIN-SUFFIX,porndesisex.com
@@ -11629,6 +11717,7 @@ payload:
   - DOMAIN-SUFFIX,pornegy.com
   - DOMAIN-SUFFIX,pornelder.com
   - DOMAIN-SUFFIX,pornelos.com
+  - DOMAIN-SUFFIX,pornenix.com
   - DOMAIN-SUFFIX,porner.tv
   - DOMAIN-SUFFIX,porner.xxx
   - DOMAIN-SUFFIX,pornerbros.com
@@ -11688,7 +11777,6 @@ payload:
   - DOMAIN-SUFFIX,porngipfy.com
   - DOMAIN-SUFFIX,porngo.com
   - DOMAIN-SUFFIX,porngo.xxx
-  - DOMAIN-SUFFIX,porngonzo.com
   - DOMAIN-SUFFIX,porngrey.net
   - DOMAIN-SUFFIX,porngun.net
   - DOMAIN-SUFFIX,porngur.com
@@ -11767,12 +11855,10 @@ payload:
   - DOMAIN-SUFFIX,pornincest.net
   - DOMAIN-SUFFIX,pornindian.ws
   - DOMAIN-SUFFIX,porninspector.com
-  - DOMAIN-SUFFIX,pornintellect.com
   - DOMAIN-SUFFIX,pornip.com
   - DOMAIN-SUFFIX,pornirani.com
   - DOMAIN-SUFFIX,pornissimo.org
   - DOMAIN-SUFFIX,pornito.net
-  - DOMAIN-SUFFIX,pornito.xxx
   - DOMAIN-SUFFIX,porniux.com
   - DOMAIN-SUFFIX,porniwank.com
   - DOMAIN-SUFFIX,pornixy.com
@@ -11836,7 +11922,6 @@ payload:
   - DOMAIN-SUFFIX,pornmode.com
   - DOMAIN-SUFFIX,pornmonde.com
   - DOMAIN-SUFFIX,pornmot.com
-  - DOMAIN-SUFFIX,pornmovie-tube.com
   - DOMAIN-SUFFIX,pornmovies-blowjob.com
   - DOMAIN-SUFFIX,pornmovies-body.com
   - DOMAIN-SUFFIX,pornmovies-point.com
@@ -11851,9 +11936,9 @@ payload:
   - DOMAIN-SUFFIX,pornmoviespoll.com
   - DOMAIN-SUFFIX,pornmoviesroll.com
   - DOMAIN-SUFFIX,pornmovieszoo.com
-  - DOMAIN-SUFFIX,pornmovs.quest
   - DOMAIN-SUFFIX,pornmz.com
   - DOMAIN-SUFFIX,pornmz.net
+  - DOMAIN-SUFFIX,pornnungxxx2.me
   - DOMAIN-SUFFIX,porno-888.com
   - DOMAIN-SUFFIX,porno-allemand.com
   - DOMAIN-SUFFIX,porno-apk.com
@@ -11862,6 +11947,7 @@ payload:
   - DOMAIN-SUFFIX,porno-bomba.net
   - DOMAIN-SUFFIX,porno-brazzers.cam
   - DOMAIN-SUFFIX,porno-chat.com
+  - DOMAIN-SUFFIX,porno-chat.ru
   - DOMAIN-SUFFIX,porno-cum.com
   - DOMAIN-SUFFIX,porno-dvd.store
   - DOMAIN-SUFFIX,porno-geschichten.com
@@ -11881,6 +11967,7 @@ payload:
   - DOMAIN-SUFFIX,porno-zona.com
   - DOMAIN-SUFFIX,porno.com
   - DOMAIN-SUFFIX,porno.fm
+  - DOMAIN-SUFFIX,porno.it
   - DOMAIN-SUFFIX,porno.limo
   - DOMAIN-SUFFIX,porno.szex.hu
   - DOMAIN-SUFFIX,porno.vegas
@@ -11893,7 +11980,6 @@ payload:
   - DOMAIN-SUFFIX,porno365.bingo
   - DOMAIN-SUFFIX,porno365.boutique
   - DOMAIN-SUFFIX,porno365.bz
-  - DOMAIN-SUFFIX,porno365.fail
   - DOMAIN-SUFFIX,porno365.fan
   - DOMAIN-SUFFIX,porno365.hiphop
   - DOMAIN-SUFFIX,porno365.la
@@ -11911,6 +11997,7 @@ payload:
   - DOMAIN-SUFFIX,porno365x.video
   - DOMAIN-SUFFIX,porno44.com
   - DOMAIN-SUFFIX,porno51.lol
+  - DOMAIN-SUFFIX,porno666.com
   - DOMAIN-SUFFIX,porno666.fo
   - DOMAIN-SUFFIX,porno666.la
   - DOMAIN-SUFFIX,porno666.link
@@ -11919,8 +12006,6 @@ payload:
   - DOMAIN-SUFFIX,porno666.video
   - DOMAIN-SUFFIX,porno666.win
   - DOMAIN-SUFFIX,porno666.work
-  - DOMAIN-SUFFIX,porno666o.ru
-  - DOMAIN-SUFFIX,porno71.com
   - DOMAIN-SUFFIX,porno80cb.site
   - DOMAIN-SUFFIX,porno80cc.site
   - DOMAIN-SUFFIX,porno80cd.site
@@ -11978,6 +12063,8 @@ payload:
   - DOMAIN-SUFFIX,pornocomic.org
   - DOMAIN-SUFFIX,pornocomlegenda.blog
   - DOMAIN-SUFFIX,pornocomlegenda.org
+  - DOMAIN-SUFFIX,pornocook.com
+  - DOMAIN-SUFFIX,pornocrados.com
   - DOMAIN-SUFFIX,pornocu15.site
   - DOMAIN-SUFFIX,pornocut.com
   - DOMAIN-SUFFIX,pornodavid.com
@@ -11986,6 +12073,7 @@ payload:
   - DOMAIN-SUFFIX,pornodingue.fr
   - DOMAIN-SUFFIX,pornodoido.com
   - DOMAIN-SUFFIX,pornodoido.com.br
+  - DOMAIN-SUFFIX,pornodoma.me
   - DOMAIN-SUFFIX,pornodot.net
   - DOMAIN-SUFFIX,pornodrive.me
   - DOMAIN-SUFFIX,pornodrochka.club
@@ -12014,6 +12102,7 @@ payload:
   - DOMAIN-SUFFIX,pornogking.com
   - DOMAIN-SUFFIX,pornognom.cz
   - DOMAIN-SUFFIX,pornogorod.net
+  - DOMAIN-SUFFIX,pornogorod44.rest
   - DOMAIN-SUFFIX,pornogram.tv
   - DOMAIN-SUFFIX,pornogramxxx.com
   - DOMAIN-SUFFIX,pornogratis.vip
@@ -12103,9 +12192,9 @@ payload:
   - DOMAIN-SUFFIX,pornorak.cc
   - DOMAIN-SUFFIX,pornorama.blog
   - DOMAIN-SUFFIX,pornorama.com
+  - DOMAIN-SUFFIX,pornoramax.com
   - DOMAIN-SUFFIX,pornoreino.com
   - DOMAIN-SUFFIX,pornoreka.info
-  - DOMAIN-SUFFIX,pornoreka.tv
   - DOMAIN-SUFFIX,pornoreportages.com
   - DOMAIN-SUFFIX,pornorina.com
   - DOMAIN-SUFFIX,pornoritze.com
@@ -12239,13 +12328,11 @@ payload:
   - DOMAIN-SUFFIX,pornsavant.com
   - DOMAIN-SUFFIX,pornsearchtube.com
   - DOMAIN-SUFFIX,pornsex-bdsm.com
-  - DOMAIN-SUFFIX,pornsexnvideos.com
   - DOMAIN-SUFFIX,pornsexvideos.net
   - DOMAIN-SUFFIX,pornsheriff.com
   - DOMAIN-SUFFIX,pornshorts.com
   - DOMAIN-SUFFIX,pornsilox.com
   - DOMAIN-SUFFIX,pornsintube.com
-  - DOMAIN-SUFFIX,pornsite24.com
   - DOMAIN-SUFFIX,pornsites.xxx
   - DOMAIN-SUFFIX,pornsitesnow.com
   - DOMAIN-SUFFIX,pornskai.com
@@ -12266,6 +12353,7 @@ payload:
   - DOMAIN-SUFFIX,pornstarplatinum.com
   - DOMAIN-SUFFIX,pornstars.tube
   - DOMAIN-SUFFIX,pornstarstart.com
+  - DOMAIN-SUFFIX,pornstaz.space
   - DOMAIN-SUFFIX,pornsteak.com
   - DOMAIN-SUFFIX,pornstellar.com
   - DOMAIN-SUFFIX,pornsticky.com
@@ -12303,6 +12391,7 @@ payload:
   - DOMAIN-SUFFIX,porntubezoo.com
   - DOMAIN-SUFFIX,porntude.com
   - DOMAIN-SUFFIX,porntv.com
+  - DOMAIN-SUFFIX,pornu.cz
   - DOMAIN-SUFFIX,pornuha365.info
   - DOMAIN-SUFFIX,pornuj.cz
   - DOMAIN-SUFFIX,pornus.pro
@@ -12328,7 +12417,6 @@ payload:
   - DOMAIN-SUFFIX,pornvideos.com
   - DOMAIN-SUFFIX,pornvideos.tv
   - DOMAIN-SUFFIX,pornvideos.xxx
-  - DOMAIN-SUFFIX,pornvideos4k.com
   - DOMAIN-SUFFIX,pornvideosact.com
   - DOMAIN-SUFFIX,pornvideosbest.com
   - DOMAIN-SUFFIX,pornvideosfile.com
@@ -12377,6 +12465,7 @@ payload:
   - DOMAIN-SUFFIX,pornyc.com
   - DOMAIN-SUFFIX,pornyork.com
   - DOMAIN-SUFFIX,pornyteen.com
+  - DOMAIN-SUFFIX,pornytv.com
   - DOMAIN-SUFFIX,pornzf.com
   - DOMAIN-SUFFIX,pornziggs.com
   - DOMAIN-SUFFIX,pornzilla.mobi
@@ -12433,12 +12522,10 @@ payload:
   - DOMAIN-SUFFIX,primesexx.com
   - DOMAIN-SUFFIX,princesscum.com
   - DOMAIN-SUFFIX,privacygratis.tv
-  - DOMAIN-SUFFIX,privat-livecam.com
   - DOMAIN-SUFFIX,privat-zapisi.com
   - DOMAIN-SUFFIX,privat-zapisi.vip
   - DOMAIN-SUFFIX,private-home-area.com
   - DOMAIN-SUFFIX,private-sexkontakte.me
-  - DOMAIN-SUFFIX,private-tapes.com
   - DOMAIN-SUFFIX,private.com
   - DOMAIN-SUFFIX,private55.com
   - DOMAIN-SUFFIX,privatecams.com
@@ -12485,7 +12572,6 @@ payload:
   - DOMAIN-SUFFIX,proporn.club
   - DOMAIN-SUFFIX,proporn.com
   - DOMAIN-SUFFIX,prostasex.cc
-  - DOMAIN-SUFFIX,prostasex.org
   - DOMAIN-SUFFIX,prostitutki.today
   - DOMAIN-SUFFIX,prostitutkimsk.xyz
   - DOMAIN-SUFFIX,prosto.tube
@@ -12556,7 +12642,6 @@ payload:
   - DOMAIN-SUFFIX,pussiex.com
   - DOMAIN-SUFFIX,pussy-worship.com
   - DOMAIN-SUFFIX,pussy.org
-  - DOMAIN-SUFFIX,pussyaz.com
   - DOMAIN-SUFFIX,pussyboy.net
   - DOMAIN-SUFFIX,pussycage.com
   - DOMAIN-SUFFIX,pussydetroyers.com
@@ -12608,7 +12693,6 @@ payload:
   - DOMAIN-SUFFIX,qceleb.com
   - DOMAIN-SUFFIX,qfilm.tv
   - DOMAIN-SUFFIX,qgleak.com
-  - DOMAIN-SUFFIX,qidiank.com
   - DOMAIN-SUFFIX,qimao.com
   - DOMAIN-SUFFIX,qinav.com
   - DOMAIN-SUFFIX,qingdaonongyedaxue.com
@@ -12646,6 +12730,7 @@ payload:
   - DOMAIN-SUFFIX,queermenow.net
   - DOMAIN-SUFFIX,queerpig.com
   - DOMAIN-SUFFIX,queissonovinha.com
+  - DOMAIN-SUFFIX,queroencontro.com
   - DOMAIN-SUFFIX,quickiefuck.com
   - DOMAIN-SUFFIX,quicksandfans.com
   - DOMAIN-SUFFIX,quim4me.com
@@ -12662,7 +12747,6 @@ payload:
   - DOMAIN-SUFFIX,r18hub.com
   - DOMAIN-SUFFIX,r34.app
   - DOMAIN-SUFFIX,r34anim.com
-  - DOMAIN-SUFFIX,r34booru.com
   - DOMAIN-SUFFIX,r34comix.com
   - DOMAIN-SUFFIX,r3sub.com
   - DOMAIN-SUFFIX,r4wd.com
@@ -12685,6 +12769,7 @@ payload:
   - DOMAIN-SUFFIX,rahatupu.net
   - DOMAIN-SUFFIX,railwan.org
   - DOMAIN-SUFFIX,rainblow.xxx
+  - DOMAIN-SUFFIX,rainhadoscontos.com
   - DOMAIN-SUFFIX,rajaasupan.buzz
   - DOMAIN-SUFFIX,rajabokep.wiki
   - DOMAIN-SUFFIX,rajahentai.net
@@ -12698,7 +12783,6 @@ payload:
   - DOMAIN-SUFFIX,rajwap2.me
   - DOMAIN-SUFFIX,rajwaptube.net
   - DOMAIN-SUFFIX,rajwaptube.org
-  - DOMAIN-SUFFIX,rambooks.com
   - DOMAIN-SUFFIX,rampant.tv
   - DOMAIN-SUFFIX,randomcum.com
   - DOMAIN-SUFFIX,randyblue.com
@@ -12744,6 +12828,7 @@ payload:
   - DOMAIN-SUFFIX,rawnudez.com
   - DOMAIN-SUFFIX,rawporn.org
   - DOMAIN-SUFFIX,rawseduce.com
+  - DOMAIN-SUFFIX,rawsexhub.vip
   - DOMAIN-SUFFIX,rbreezy.xyz
   - DOMAIN-SUFFIX,rdooll.com
   - DOMAIN-SUFFIX,rdrfw.com
@@ -12768,6 +12853,7 @@ payload:
   - DOMAIN-SUFFIX,realescort.se
   - DOMAIN-SUFFIX,realgfporn.com
   - DOMAIN-SUFFIX,realgranny.com
+  - DOMAIN-SUFFIX,realhomefuck.com
   - DOMAIN-SUFFIX,realincesttube.com
   - DOMAIN-SUFFIX,realincestvideos.org
   - DOMAIN-SUFFIX,realitykings.com
@@ -12818,7 +12904,6 @@ payload:
   - DOMAIN-SUFFIX,redkorea19.com
   - DOMAIN-SUFFIX,redlights.nl
   - DOMAIN-SUFFIX,redmaal.cc
-  - DOMAIN-SUFFIX,redneckjohn.com
   - DOMAIN-SUFFIX,redpics.pro
   - DOMAIN-SUFFIX,redporn.asia
   - DOMAIN-SUFFIX,redporn.me
@@ -12904,6 +12989,7 @@ payload:
   - DOMAIN-SUFFIX,richgayporn.com
   - DOMAIN-SUFFIX,rickysroom.com
   - DOMAIN-SUFFIX,ricoysuave.com
+  - DOMAIN-SUFFIX,rikitake.com
   - DOMAIN-SUFFIX,ringtonetrue.com
   - DOMAIN-SUFFIX,rintor.net
   - DOMAIN-SUFFIX,rintor.org
@@ -12938,6 +13024,7 @@ payload:
   - DOMAIN-SUFFIX,rock.porn
   - DOMAIN-SUFFIX,rocket-inc.net
   - DOMAIN-SUFFIX,rofap.com
+  - DOMAIN-SUFFIX,roidedgoon.com
   - DOMAIN-SUFFIX,roksati.pl
   - DOMAIN-SUFFIX,rokuhentai.com
   - DOMAIN-SUFFIX,roliki.tv
@@ -12953,7 +13040,6 @@ payload:
   - DOMAIN-SUFFIX,rosavip.com.br
   - DOMAIN-SUFFIX,rosemarydoll.com
   - DOMAIN-SUFFIX,rosepic.vip
-  - DOMAIN-SUFFIX,rosesok.com
   - DOMAIN-SUFFIX,rosextube.com
   - DOMAIN-SUFFIX,roshutu-shuuti.net
   - DOMAIN-SUFFIX,roshy.live
@@ -12967,6 +13053,7 @@ payload:
   - DOMAIN-SUFFIX,roughstraightmen.com
   - DOMAIN-SUFFIX,roum29.xyz
   - DOMAIN-SUFFIX,rouman5.com
+  - DOMAIN-SUFFIX,routinaty.com
   - DOMAIN-SUFFIX,rouvb1.xyz
   - DOMAIN-SUFFIX,rouvb2.xyz
   - DOMAIN-SUFFIX,rov69.com
@@ -12990,7 +13077,6 @@ payload:
   - DOMAIN-SUFFIX,rubsguide.com
   - DOMAIN-SUFFIX,ruby-av.com
   - DOMAIN-SUFFIX,rubynocturne.com
-  - DOMAIN-SUFFIX,rucams.su
   - DOMAIN-SUFFIX,rudefly.com
   - DOMAIN-SUFFIX,ruedux.com
   - DOMAIN-SUFFIX,ruenu.com
@@ -13043,7 +13129,6 @@ payload:
   - DOMAIN-SUFFIX,runetki-live.ru
   - DOMAIN-SUFFIX,runetki-online.net
   - DOMAIN-SUFFIX,runetki.com
-  - DOMAIN-SUFFIX,runetki18.com
   - DOMAIN-SUFFIX,runetki2.com
   - DOMAIN-SUFFIX,runetki3.com
   - DOMAIN-SUFFIX,runetki6.com
@@ -13088,6 +13173,7 @@ payload:
   - DOMAIN-SUFFIX,russmature.mobi
   - DOMAIN-SUFFIX,russoporno.lol
   - DOMAIN-SUFFIX,rusuchka.com
+  - DOMAIN-SUFFIX,rusuporn.com
   - DOMAIN-SUFFIX,rusvideochat.net
   - DOMAIN-SUFFIX,rusvideos.app
   - DOMAIN-SUFFIX,rusvideos.cc
@@ -13114,6 +13200,8 @@ payload:
   - DOMAIN-SUFFIX,s-forum.biz
   - DOMAIN-SUFFIX,s3xd.com
   - DOMAIN-SUFFIX,s3xdolls.com
+  - DOMAIN-SUFFIX,sabaw.net
+  - DOMAIN-SUFFIX,sabawvid.com
   - DOMAIN-SUFFIX,sadeceturkfilmleri1.cc
   - DOMAIN-SUFFIX,sadeceturkfilmleri2.cc
   - DOMAIN-SUFFIX,sadist-avreview.com
@@ -13190,7 +13278,6 @@ payload:
   - DOMAIN-SUFFIX,scenedex.org
   - DOMAIN-SUFFIX,schambereich.org
   - DOMAIN-SUFFIX,schoolofsquirt.com
-  - DOMAIN-SUFFIX,schwarze-rose.cc
   - DOMAIN-SUFFIX,scissorfoxes.com
   - DOMAIN-SUFFIX,scoreclassics.com
   - DOMAIN-SUFFIX,scoreland.com
@@ -13218,6 +13305,7 @@ payload:
   - DOMAIN-SUFFIX,sebokep.com
   - DOMAIN-SUFFIX,sebokep.me
   - DOMAIN-SUFFIX,sebokep.vip
+  - DOMAIN-SUFFIX,sechkhmer.com
   - DOMAIN-SUFFIX,secondlove.nl
   - DOMAIN-SUFFIX,secret-matureporn.com
   - DOMAIN-SUFFIX,secretarypics.com
@@ -13257,7 +13345,6 @@ payload:
   - DOMAIN-SUFFIX,seks-studentki.com
   - DOMAIN-SUFFIX,seks-studentki.love
   - DOMAIN-SUFFIX,seks-studentki.top
-  - DOMAIN-SUFFIX,seks-video.net
   - DOMAIN-SUFFIX,seksavid.com
   - DOMAIN-SUFFIX,seksceritalucah.com
   - DOMAIN-SUFFIX,seksczat.org
@@ -13393,6 +13480,7 @@ payload:
   - DOMAIN-SUFFIX,sex-young.com
   - DOMAIN-SUFFIX,sex.co.it
   - DOMAIN-SUFFIX,sex.com
+  - DOMAIN-SUFFIX,sex0098.com
   - DOMAIN-SUFFIX,sex021.com
   - DOMAIN-SUFFIX,sex1.hu
   - DOMAIN-SUFFIX,sex100.mom
@@ -13511,6 +13599,7 @@ payload:
   - DOMAIN-SUFFIX,sexdoma.mom
   - DOMAIN-SUFFIX,sexdots.com
   - DOMAIN-SUFFIX,sexdug.net
+  - DOMAIN-SUFFIX,sexe-model.net
   - DOMAIN-SUFFIX,sexe911.com
   - DOMAIN-SUFFIX,sexedchat.com
   - DOMAIN-SUFFIX,sexeey.com
@@ -13518,6 +13607,7 @@ payload:
   - DOMAIN-SUFFIX,sexeggs.org
   - DOMAIN-SUFFIX,sexeintime.com
   - DOMAIN-SUFFIX,sexelarab.com
+  - DOMAIN-SUFFIX,sexemodel.one
   - DOMAIN-SUFFIX,sexemulator.com
   - DOMAIN-SUFFIX,sexencounters.com
   - DOMAIN-SUFFIX,sexenligne.com
@@ -13573,6 +13663,7 @@ payload:
   - DOMAIN-SUFFIX,sexiveo.com
   - DOMAIN-SUFFIX,sexixner.com
   - DOMAIN-SUFFIX,sexjanet.com
+  - DOMAIN-SUFFIX,sexjavhd.blog
   - DOMAIN-SUFFIX,sexjepang.net
   - DOMAIN-SUFFIX,sexjobs.eu
   - DOMAIN-SUFFIX,sexjobs.gr
@@ -13588,7 +13679,6 @@ payload:
   - DOMAIN-SUFFIX,sexkontakty.com
   - DOMAIN-SUFFIX,sexkontakty.cz
   - DOMAIN-SUFFIX,sexlek.nl
-  - DOMAIN-SUFFIX,sexliaisons.com
   - DOMAIN-SUFFIX,sexlife.jp
   - DOMAIN-SUFFIX,sexlikereal.com
   - DOMAIN-SUFFIX,sexlilarab.com
@@ -13608,6 +13698,7 @@ payload:
   - DOMAIN-SUFFIX,sexmature.xxx
   - DOMAIN-SUFFIX,sexmaturemovies.com
   - DOMAIN-SUFFIX,sexmaza.com
+  - DOMAIN-SUFFIX,sexmekoritsia.gr
   - DOMAIN-SUFFIX,sexmex.xxx
   - DOMAIN-SUFFIX,sexmix.net
   - DOMAIN-SUFFIX,sexmixxx.com
@@ -13652,7 +13743,9 @@ payload:
   - DOMAIN-SUFFIX,sexnyk.com
   - DOMAIN-SUFFIX,sexo24.com
   - DOMAIN-SUFFIX,sexo3.com
+  - DOMAIN-SUFFIX,sexo9.com
   - DOMAIN-SUFFIX,sexoamador.net
+  - DOMAIN-SUFFIX,sexoanal.biz
   - DOMAIN-SUFFIX,sexoaovivo.org
   - DOMAIN-SUFFIX,sexoasis.com
   - DOMAIN-SUFFIX,sexocean.net
@@ -13667,8 +13760,10 @@ payload:
   - DOMAIN-SUFFIX,sexomalta.com
   - DOMAIN-SUFFIX,sexonorte.cl
   - DOMAIN-SUFFIX,sexoporno.blog
+  - DOMAIN-SUFFIX,sexoprivado.com
   - DOMAIN-SUFFIX,sexoro.com
   - DOMAIN-SUFFIX,sexosur.cl
+  - DOMAIN-SUFFIX,sexotok.com
   - DOMAIN-SUFFIX,sexovidos.com
   - DOMAIN-SUFFIX,sexozilla.com
   - DOMAIN-SUFFIX,sexpebune.com
@@ -13682,6 +13777,7 @@ payload:
   - DOMAIN-SUFFIX,sexplayed.com
   - DOMAIN-SUFFIX,sexplex.com
   - DOMAIN-SUFFIX,sexporn.pro
+  - DOMAIN-SUFFIX,sexporno.vip
   - DOMAIN-SUFFIX,sexporno5.site
   - DOMAIN-SUFFIX,sexporno69.com
   - DOMAIN-SUFFIX,sexpornoxxx.net
@@ -13719,6 +13815,7 @@ payload:
   - DOMAIN-SUFFIX,sexteachermom.com
   - DOMAIN-SUFFIX,sexteller.com
   - DOMAIN-SUFFIX,sextext.me
+  - DOMAIN-SUFFIX,sextfriend.com
   - DOMAIN-SUFFIX,sextfun.com
   - DOMAIN-SUFFIX,sexthai.vip
   - DOMAIN-SUFFIX,sexties.com
@@ -13760,6 +13857,7 @@ payload:
   - DOMAIN-SUFFIX,sexureka.com
   - DOMAIN-SUFFIX,sexuria.net
   - DOMAIN-SUFFIX,sexvanphong.xyz
+  - DOMAIN-SUFFIX,sexvedios.click
   - DOMAIN-SUFFIX,sexveodies.com
   - DOMAIN-SUFFIX,sexverhalen.com
   - DOMAIN-SUFFIX,sexvid.fyi
@@ -13802,9 +13900,12 @@ payload:
   - DOMAIN-SUFFIX,sexvideostelugu.click
   - DOMAIN-SUFFIX,sexvideosxxx.cc
   - DOMAIN-SUFFIX,sexvideox.net
+  - DOMAIN-SUFFIX,sexvids.net
   - DOMAIN-SUFFIX,sexviet69x.net
+  - DOMAIN-SUFFIX,sexviethd.xyz
   - DOMAIN-SUFFIX,sexvietnew.biz
   - DOMAIN-SUFFIX,sexvietsubs.com
+  - DOMAIN-SUFFIX,sexvietsubs.pro
   - DOMAIN-SUFFIX,sexviraal.nl
   - DOMAIN-SUFFIX,sexviu.com
   - DOMAIN-SUFFIX,sexvn123.net
@@ -13831,7 +13932,6 @@ payload:
   - DOMAIN-SUFFIX,sexxxxvideos.rodeo
   - DOMAIN-SUFFIX,sexxxydesiporn.com
   - DOMAIN-SUFFIX,sexy-egirls.tv
-  - DOMAIN-SUFFIX,sexy-girls-live.net
   - DOMAIN-SUFFIX,sexy-models.net
   - DOMAIN-SUFFIX,sexy-parade.com
   - DOMAIN-SUFFIX,sexy-photos.net
@@ -13862,7 +13962,6 @@ payload:
   - DOMAIN-SUFFIX,sexyforums.com
   - DOMAIN-SUFFIX,sexyfuck.net
   - DOMAIN-SUFFIX,sexyfuckgames.com
-  - DOMAIN-SUFFIX,sexygirl.cc
   - DOMAIN-SUFFIX,sexygirlspics.com
   - DOMAIN-SUFFIX,sexygirlspics.live
   - DOMAIN-SUFFIX,sexyguidaitalia.com
@@ -13886,10 +13985,10 @@ payload:
   - DOMAIN-SUFFIX,sexyrealsexdolls.com
   - DOMAIN-SUFFIX,sexyscope.online
   - DOMAIN-SUFFIX,sexysexdoll.com
+  - DOMAIN-SUFFIX,sexyshowcam.com
   - DOMAIN-SUFFIX,sexysluts.tv
   - DOMAIN-SUFFIX,sexysluzza.com
   - DOMAIN-SUFFIX,sexytrunk.com
-  - DOMAIN-SUFFIX,sexytwinks.net
   - DOMAIN-SUFFIX,sexyvideo.com.co
   - DOMAIN-SUFFIX,sexyvideo.one
   - DOMAIN-SUFFIX,sexyvideos.io
@@ -14085,6 +14184,7 @@ payload:
   - DOMAIN-SUFFIX,sjsdd.net
   - DOMAIN-SUFFIX,skbj.tv
   - DOMAIN-SUFFIX,skeeping.com
+  - DOMAIN-SUFFIX,skeetag.com
   - DOMAIN-SUFFIX,sketboy.com
   - DOMAIN-SUFFIX,skibbel.com
   - DOMAIN-SUFFIX,skinnymatures.com
@@ -14139,7 +14239,6 @@ payload:
   - DOMAIN-SUFFIX,smlsy.com
   - DOMAIN-SUFFIX,smokingfetishkingdom.com
   - DOMAIN-SUFFIX,smokingsweeties.com
-  - DOMAIN-SUFFIX,smood.ch
   - DOMAIN-SUFFIX,smotretporno.rest
   - DOMAIN-SUFFIX,smotri.com
   - DOMAIN-SUFFIX,smpixie.com
@@ -14158,7 +14257,6 @@ payload:
   - DOMAIN-SUFFIX,smutty.com
   - DOMAIN-SUFFIX,smutzo.com
   - DOMAIN-SUFFIX,snack-bba.com
-  - DOMAIN-SUFFIX,snadgy.com
   - DOMAIN-SUFFIX,snapsell.org
   - DOMAIN-SUFFIX,sndkto.xyz
   - DOMAIN-SUFFIX,snifffr.com
@@ -14181,7 +14279,6 @@ payload:
   - DOMAIN-SUFFIX,sogclub.com
   - DOMAIN-SUFFIX,sohot.cyou
   - DOMAIN-SUFFIX,sokoosoko.com
-  - DOMAIN-SUFFIX,sokpiski.ru
   - DOMAIN-SUFFIX,solarium.tv
   - DOMAIN-SUFFIX,solidcams.com
   - DOMAIN-SUFFIX,solopornoitaliani.xxx
@@ -14193,13 +14290,11 @@ payload:
   - DOMAIN-SUFFIX,someonesister.com
   - DOMAIN-SUFFIX,songyedu.com
   - DOMAIN-SUFFIX,songyewen.com
-  - DOMAIN-SUFFIX,songzimanhua.com
   - DOMAIN-SUFFIX,sonovinhasbr.com
   - DOMAIN-SUFFIX,soolakhi.com
   - DOMAIN-SUFFIX,sooshong.com
   - DOMAIN-SUFFIX,sopornvideos.com
   - DOMAIN-SUFFIX,sorrymother.to
-  - DOMAIN-SUFFIX,sortedgirls.com
   - DOMAIN-SUFFIX,sortporn.com
   - DOMAIN-SUFFIX,sorynna.com
   - DOMAIN-SUFFIX,sos.xxx
@@ -14254,7 +14349,6 @@ payload:
   - DOMAIN-SUFFIX,spice-tv.jp
   - DOMAIN-SUFFIX,spicevids.com
   - DOMAIN-SUFFIX,spicy-box.com
-  - DOMAIN-SUFFIX,spicy-fuck.com
   - DOMAIN-SUFFIX,spicy.porn
   - DOMAIN-SUFFIX,spicybabe.net
   - DOMAIN-SUFFIX,spicybigbutt.com
@@ -14278,14 +14372,13 @@ payload:
   - DOMAIN-SUFFIX,spreee.pro
   - DOMAIN-SUFFIX,springporno.com
   - DOMAIN-SUFFIX,sprosi-mail.ru
-  - DOMAIN-SUFFIX,spunkpage.com
   - DOMAIN-SUFFIX,spunkpornpics.com
   - DOMAIN-SUFFIX,spunkysex.com
-  - DOMAIN-SUFFIX,spybangs.com
   - DOMAIN-SUFFIX,spycamfromguys.com
   - DOMAIN-SUFFIX,spyceleb.com
   - DOMAIN-SUFFIX,spycock.com
   - DOMAIN-SUFFIX,spyfam.com
+  - DOMAIN-SUFFIX,spysexfuck.com
   - DOMAIN-SUFFIX,spysextape.com
   - DOMAIN-SUFFIX,squirt.org
   - DOMAIN-SUFFIX,squirting.world
@@ -14329,7 +14422,6 @@ payload:
   - DOMAIN-SUFFIX,storyblack.com
   - DOMAIN-SUFFIX,storyofthepast.xyz
   - DOMAIN-SUFFIX,storywala.net
-  - DOMAIN-SUFFIX,stpubs.com
   - DOMAIN-SUFFIX,str8ongay.com
   - DOMAIN-SUFFIX,str8upgayporn.com
   - DOMAIN-SUFFIX,strangercam.com
@@ -14396,6 +14488,8 @@ payload:
   - DOMAIN-SUFFIX,stripchatgirls.com
   - DOMAIN-SUFFIX,stripchatlive.com
   - DOMAIN-SUFFIX,stripchatnow.com
+  - DOMAIN-SUFFIX,stripchatpremium.com
+  - DOMAIN-SUFFIX,stripchatprivate.com
   - DOMAIN-SUFFIX,stripchats.app
   - DOMAIN-SUFFIX,stripchats.chat
   - DOMAIN-SUFFIX,stripchats.direct
@@ -14409,6 +14503,7 @@ payload:
   - DOMAIN-SUFFIX,stripchats.webcam
   - DOMAIN-SUFFIX,stripchats.website
   - DOMAIN-SUFFIX,stripchatshow.global
+  - DOMAIN-SUFFIX,stripchattv.com
   - DOMAIN-SUFFIX,stripdirty.com
   - DOMAIN-SUFFIX,striphours.com
   - DOMAIN-SUFFIX,striphub.cam
@@ -14647,12 +14742,10 @@ payload:
   - DOMAIN-SUFFIX,tarego.com
   - DOMAIN-SUFFIX,tarenoi.com
   - DOMAIN-SUFFIX,tasexy.com
-  - DOMAIN-SUFFIX,tasiporn.info
   - DOMAIN-SUFFIX,tastyblacks.com
   - DOMAIN-SUFFIX,tastymovie.com
   - DOMAIN-SUFFIX,tastymovie.mobi
   - DOMAIN-SUFFIX,tatarada.com.br
-  - DOMAIN-SUFFIX,tatlidede.com.tr
   - DOMAIN-SUFFIX,taxcreditsforworkersandfamilies.org
   - DOMAIN-SUFFIX,taxi69.com
   - DOMAIN-SUFFIX,taxidrivermovie.com
@@ -14679,7 +14772,6 @@ payload:
   - DOMAIN-SUFFIX,teen21.com
   - DOMAIN-SUFFIX,teenager365.to
   - DOMAIN-SUFFIX,teenagerv.com
-  - DOMAIN-SUFFIX,teenax.com
   - DOMAIN-SUFFIX,teenbestialitysex.com
   - DOMAIN-SUFFIX,teencamvideos.me
   - DOMAIN-SUFFIX,teencunt.net
@@ -14694,7 +14786,6 @@ payload:
   - DOMAIN-SUFFIX,teenintimate.com
   - DOMAIN-SUFFIX,teenmegaworld.net
   - DOMAIN-SUFFIX,teenochka6.site
-  - DOMAIN-SUFFIX,teenpix.org
   - DOMAIN-SUFFIX,teenporn24.net
   - DOMAIN-SUFFIX,teenporngallery.net
   - DOMAIN-SUFFIX,teenporno.xxx
@@ -14721,7 +14812,6 @@ payload:
   - DOMAIN-SUFFIX,teenvaginapics.com
   - DOMAIN-SUFFIX,teenworldsex.com
   - DOMAIN-SUFFIX,teenxxx-tube.com
-  - DOMAIN-SUFFIX,teenxxxhub.com
   - DOMAIN-SUFFIX,teenxxxmov.com
   - DOMAIN-SUFFIX,teenxxxvideo.net
   - DOMAIN-SUFFIX,teenxy.com
@@ -14917,7 +15007,6 @@ payload:
   - DOMAIN-SUFFIX,thirsthub.cc
   - DOMAIN-SUFFIX,thisav2.com
   - DOMAIN-SUFFIX,thishentai.org
-  - DOMAIN-SUFFIX,thisit.top
   - DOMAIN-SUFFIX,thisvid.com
   - DOMAIN-SUFFIX,thisvidscat.net
   - DOMAIN-SUFFIX,thlive69.net
@@ -15053,8 +15142,6 @@ payload:
   - DOMAIN-SUFFIX,tokyomotion.com
   - DOMAIN-SUFFIX,tokyomotion.net
   - DOMAIN-SUFFIX,tokyoporn.top
-  - DOMAIN-SUFFIX,tokyopornox.com
-  - DOMAIN-SUFFIX,tokyoporns.com
   - DOMAIN-SUFFIX,tokyovsporn.com
   - DOMAIN-SUFFIX,tokyoxmovies.com
   - DOMAIN-SUFFIX,tomodachinpo.com
@@ -15124,7 +15211,6 @@ payload:
   - DOMAIN-SUFFIX,totempole666.com
   - DOMAIN-SUFFIX,totoleak.com
   - DOMAIN-SUFFIX,touchmymelons.com
-  - DOMAIN-SUFFIX,touchmywife.com
   - DOMAIN-SUFFIX,toumpano.net
   - DOMAIN-SUFFIX,townofsins.com
   - DOMAIN-SUFFIX,toxamedia.com
@@ -15399,12 +15485,12 @@ payload:
   - DOMAIN-SUFFIX,turkipcam.com
   - DOMAIN-SUFFIX,turkporno55.lat
   - DOMAIN-SUFFIX,turkzzers.net
-  - DOMAIN-SUFFIX,turnpornvideos.com
   - DOMAIN-SUFFIX,tuscl.net
   - DOMAIN-SUFFIX,tushy.com
   - DOMAIN-SUFFIX,tusuporn.top
   - DOMAIN-SUFFIX,tutvumiskeskus.com
   - DOMAIN-SUFFIX,tuzac.com
+  - DOMAIN-SUFFIX,tv555.cn
   - DOMAIN-SUFFIX,tvenporno.com
   - DOMAIN-SUFFIX,tvoe-porno1.click
   - DOMAIN-SUFFIX,tvoe.porn
@@ -15456,6 +15542,7 @@ payload:
   - DOMAIN-SUFFIX,tyler-brown.com
   - DOMAIN-SUFFIX,tyoieronews.com
   - DOMAIN-SUFFIX,tyyszy.com
+  - DOMAIN-SUFFIX,tz373.com
   - DOMAIN-SUFFIX,u18chan.com
   - DOMAIN-SUFFIX,u8888one.baby
   - DOMAIN-SUFFIX,u9a9.com
@@ -15706,7 +15793,6 @@ payload:
   - DOMAIN-SUFFIX,victor96.com
   - DOMAIN-SUFFIX,victoriamilan.com
   - DOMAIN-SUFFIX,vid-01t.com
-  - DOMAIN-SUFFIX,vid-ap.com
   - DOMAIN-SUFFIX,vid-boo.com
   - DOMAIN-SUFFIX,vid-bp.com
   - DOMAIN-SUFFIX,vid-bx.com
@@ -15758,6 +15844,7 @@ payload:
   - DOMAIN-SUFFIX,videomonstr.com
   - DOMAIN-SUFFIX,videooxxx.com
   - DOMAIN-SUFFIX,videoporn.tube
+  - DOMAIN-SUFFIX,videoporn2020.com
   - DOMAIN-SUFFIX,videopornl.com
   - DOMAIN-SUFFIX,videopornoinceste.xxx
   - DOMAIN-SUFFIX,videopornoitaliani.com
@@ -15814,6 +15901,7 @@ payload:
   - DOMAIN-SUFFIX,vidzx.org
   - DOMAIN-SUFFIX,vieille-mamie.org
   - DOMAIN-SUFFIX,vieillecochonne.net
+  - DOMAIN-SUFFIX,vieillecochonne.org
   - DOMAIN-SUFFIX,viet69.be
   - DOMAIN-SUFFIX,viet69hd.com
   - DOMAIN-SUFFIX,viet69hihi.net
@@ -15904,7 +15992,6 @@ payload:
   - DOMAIN-SUFFIX,vixen.com
   - DOMAIN-SUFFIX,vixenplus.com
   - DOMAIN-SUFFIX,vixensfetishtheater.com
-  - DOMAIN-SUFFIX,vixenslivecams.com
   - DOMAIN-SUFFIX,vixie.art
   - DOMAIN-SUFFIX,vixpluses.com
   - DOMAIN-SUFFIX,vizionist.pro
@@ -15947,7 +16034,6 @@ payload:
   - DOMAIN-SUFFIX,vondres.com
   - DOMAIN-SUFFIX,voodi.ee
   - DOMAIN-SUFFIX,voproom.com
-  - DOMAIN-SUFFIX,vosaclub.org
   - DOMAIN-SUFFIX,vosfemmes.com
   - DOMAIN-SUFFIX,votefreeporn.com
   - DOMAIN-SUFFIX,voxxl.net
@@ -15969,6 +16055,7 @@ payload:
   - DOMAIN-SUFFIX,voyeurhouse.com
   - DOMAIN-SUFFIX,voyeurhouselive.com
   - DOMAIN-SUFFIX,voyeurjpg.com
+  - DOMAIN-SUFFIX,voyeurpornclick.com
   - DOMAIN-SUFFIX,voyeurpornfree.com
   - DOMAIN-SUFFIX,voyeursexcloud.com
   - DOMAIN-SUFFIX,voyeursexplus.com
@@ -15984,7 +16071,6 @@ payload:
   - DOMAIN-SUFFIX,vr-ero.net
   - DOMAIN-SUFFIX,vrbangers.com
   - DOMAIN-SUFFIX,vrbone.com
-  - DOMAIN-SUFFIX,vrbtrans.com
   - DOMAIN-SUFFIX,vrcamgirls.com
   - DOMAIN-SUFFIX,vrcamshot.com
   - DOMAIN-SUFFIX,vrconk.com
@@ -16092,13 +16178,11 @@ payload:
   - DOMAIN-SUFFIX,webcam-888.com
   - DOMAIN-SUFFIX,webcam-record.com
   - DOMAIN-SUFFIX,webcam-show.org
-  - DOMAIN-SUFFIX,webcam.top
   - DOMAIN-SUFFIX,webcam24chat.com
   - DOMAIN-SUFFIX,webcambabes.nl
   - DOMAIN-SUFFIX,webcamchats.org
   - DOMAIN-SUFFIX,webcamexchange.com
   - DOMAIN-SUFFIX,webcamfiles.com
-  - DOMAIN-SUFFIX,webcamgirl.biz
   - DOMAIN-SUFFIX,webcamgirlclub.com
   - DOMAIN-SUFFIX,webcamgirls.chat
   - DOMAIN-SUFFIX,webcamjackers.com
@@ -16109,7 +16193,6 @@ payload:
   - DOMAIN-SUFFIX,webcams.com
   - DOMAIN-SUFFIX,webcamsex-gratis.nl
   - DOMAIN-SUFFIX,webcamsex.nl
-  - DOMAIN-SUFFIX,webcamsfetish.com
   - DOMAIN-SUFFIX,webcamshow.cc
   - DOMAIN-SUFFIX,webcamsluts.ru
   - DOMAIN-SUFFIX,webcamsplace.com
@@ -16204,7 +16287,6 @@ payload:
   - DOMAIN-SUFFIX,wifebucket.com
   - DOMAIN-SUFFIX,wifelovers.com
   - DOMAIN-SUFFIX,wifeposter.com
-  - DOMAIN-SUFFIX,wifesbank.com
   - DOMAIN-SUFFIX,wifesfilmed.com
   - DOMAIN-SUFFIX,wifewantstoplay.com
   - DOMAIN-SUFFIX,wifewoman.com
@@ -16215,7 +16297,6 @@ payload:
   - DOMAIN-SUFFIX,wikwikesia.store
   - DOMAIN-SUFFIX,wildcritters.ws
   - DOMAIN-SUFFIX,wildestporn.com
-  - DOMAIN-SUFFIX,wildfanny.com
   - DOMAIN-SUFFIX,wildkittys.com
   - DOMAIN-SUFFIX,wildsexting.com
   - DOMAIN-SUFFIX,wildskirts.com
@@ -16459,8 +16540,10 @@ payload:
   - DOMAIN-SUFFIX,xhamster.best
   - DOMAIN-SUFFIX,xhamster.com
   - DOMAIN-SUFFIX,xhamster.desi
+  - DOMAIN-SUFFIX,xhamster.help
   - DOMAIN-SUFFIX,xhamster.ltd
   - DOMAIN-SUFFIX,xhamster.one
+  - DOMAIN-SUFFIX,xhamster.org
   - DOMAIN-SUFFIX,xhamster.tv
   - DOMAIN-SUFFIX,xhamster.world
   - DOMAIN-SUFFIX,xhamster.xxx
@@ -16649,10 +16732,10 @@ payload:
   - DOMAIN-SUFFIX,xmasti18.com
   - DOMAIN-SUFFIX,xmatch.com
   - DOMAIN-SUFFIX,xmateur.com
-  - DOMAIN-SUFFIX,xmaturepornpics.com
   - DOMAIN-SUFFIX,xmaturs.com
   - DOMAIN-SUFFIX,xmaza.adult
   - DOMAIN-SUFFIX,xmaza.buzz
+  - DOMAIN-SUFFIX,xmaza.help
   - DOMAIN-SUFFIX,xmaza.nl
   - DOMAIN-SUFFIX,xmaza.tv
   - DOMAIN-SUFFIX,xme.bio
@@ -16864,6 +16947,7 @@ payload:
   - DOMAIN-SUFFIX,xnxx-xxx.org
   - DOMAIN-SUFFIX,xnxx-xxx.pro
   - DOMAIN-SUFFIX,xnxx-zoo.com
+  - DOMAIN-SUFFIX,xnxx.click
   - DOMAIN-SUFFIX,xnxx.club
   - DOMAIN-SUFFIX,xnxx.co
   - DOMAIN-SUFFIX,xnxx.co.im
@@ -16926,7 +17010,6 @@ payload:
   - DOMAIN-SUFFIX,xnxxbang.com
   - DOMAIN-SUFFIX,xnxxbest.com
   - DOMAIN-SUFFIX,xnxxbest.pro
-  - DOMAIN-SUFFIX,xnxxcity.com
   - DOMAIN-SUFFIX,xnxxcom.xyz
   - DOMAIN-SUFFIX,xnxxcore.com
   - DOMAIN-SUFFIX,xnxxdesi.cc
@@ -16992,7 +17075,6 @@ payload:
   - DOMAIN-SUFFIX,xogx.com
   - DOMAIN-SUFFIX,xorgasmo.com
   - DOMAIN-SUFFIX,xorgasmos.net
-  - DOMAIN-SUFFIX,xoriental.com
   - DOMAIN-SUFFIX,xossip.pro
   - DOMAIN-SUFFIX,xossipy.com
   - DOMAIN-SUFFIX,xotic.ai
@@ -17041,7 +17123,6 @@ payload:
   - DOMAIN-SUFFIX,xscandals.com
   - DOMAIN-SUFFIX,xscenes.top
   - DOMAIN-SUFFIX,xseenx.com
-  - DOMAIN-SUFFIX,xsex-tubes.com
   - DOMAIN-SUFFIX,xsexcomics.com
   - DOMAIN-SUFFIX,xsexvideos.rodeo
   - DOMAIN-SUFFIX,xshaker.net
@@ -17072,7 +17153,6 @@ payload:
   - DOMAIN-SUFFIX,xtusubs.com
   - DOMAIN-SUFFIX,xtvporn.com
   - DOMAIN-SUFFIX,xujan.com
-  - DOMAIN-SUFFIX,xundress.com
   - DOMAIN-SUFFIX,xunfang.io
   - DOMAIN-SUFFIX,xv-horezeedipaif.com
   - DOMAIN-SUFFIX,xv-ru.com
@@ -17132,6 +17212,7 @@ payload:
   - DOMAIN-SUFFIX,xvideos.media
   - DOMAIN-SUFFIX,xvideos.net
   - DOMAIN-SUFFIX,xvideos.online
+  - DOMAIN-SUFFIX,xvideos.page
   - DOMAIN-SUFFIX,xvideos.party
   - DOMAIN-SUFFIX,xvideos.red
   - DOMAIN-SUFFIX,xvideos.tube
@@ -17360,6 +17441,7 @@ payload:
   - DOMAIN-SUFFIX,xxxdbx.com
   - DOMAIN-SUFFIX,xxxdd.net
   - DOMAIN-SUFFIX,xxxdee.me
+  - DOMAIN-SUFFIX,xxxdesisexvideos.com
   - DOMAIN-SUFFIX,xxxdesiz.com
   - DOMAIN-SUFFIX,xxxdessert.com
   - DOMAIN-SUFFIX,xxxdit.com
@@ -17367,10 +17449,8 @@ payload:
   - DOMAIN-SUFFIX,xxxdoga.com
   - DOMAIN-SUFFIX,xxxdominicana.com
   - DOMAIN-SUFFIX,xxxengine.net
-  - DOMAIN-SUFFIX,xxxevery.day
   - DOMAIN-SUFFIX,xxxfakehub.com
   - DOMAIN-SUFFIX,xxxfans.tube
-  - DOMAIN-SUFFIX,xxxfaps.com
   - DOMAIN-SUFFIX,xxxfast.com
   - DOMAIN-SUFFIX,xxxfetish.tube
   - DOMAIN-SUFFIX,xxxfile.org
@@ -17492,7 +17572,6 @@ payload:
   - DOMAIN-SUFFIX,xxxsex-blowjob.com
   - DOMAIN-SUFFIX,xxxsex-japan.com
   - DOMAIN-SUFFIX,xxxsex-japanese.com
-  - DOMAIN-SUFFIX,xxxsex.pro
   - DOMAIN-SUFFIX,xxxsex.site
   - DOMAIN-SUFFIX,xxxsexcomix.com
   - DOMAIN-SUFFIX,xxxsexiness.com
@@ -17559,13 +17638,13 @@ payload:
   - DOMAIN-SUFFIX,xxxtubecontent.com
   - DOMAIN-SUFFIX,xxxtubecove.com
   - DOMAIN-SUFFIX,xxxtubedot.com
+  - DOMAIN-SUFFIX,xxxtubeedge.com
   - DOMAIN-SUFFIX,xxxtubefat.com
   - DOMAIN-SUFFIX,xxxtubegf.com
   - DOMAIN-SUFFIX,xxxtubeguru.com
   - DOMAIN-SUFFIX,xxxtubejapan.com
   - DOMAIN-SUFFIX,xxxtubelife.com
   - DOMAIN-SUFFIX,xxxtubeme.com
-  - DOMAIN-SUFFIX,xxxtubemod.com
   - DOMAIN-SUFFIX,xxxtubemov.com
   - DOMAIN-SUFFIX,xxxtubenature.com
   - DOMAIN-SUFFIX,xxxtuberec.com
@@ -17603,7 +17682,7 @@ payload:
   - DOMAIN-SUFFIX,xxxvideos-asian.com
   - DOMAIN-SUFFIX,xxxvideos-bdsm.com
   - DOMAIN-SUFFIX,xxxvideos-club.com
-  - DOMAIN-SUFFIX,xxxvideos-gay.com
+  - DOMAIN-SUFFIX,xxxvideos-dump.com
   - DOMAIN-SUFFIX,xxxvideos-key.com
   - DOMAIN-SUFFIX,xxxvideos-okay.com
   - DOMAIN-SUFFIX,xxxvideos-scape.com
@@ -17660,7 +17739,6 @@ payload:
   - DOMAIN-SUFFIX,xxxzoosex.in
   - DOMAIN-SUFFIX,xxxzootube.com
   - DOMAIN-SUFFIX,xyhero.com
-  - DOMAIN-SUFFIX,xym9.com
   - DOMAIN-SUFFIX,xyzcomics.com
   - DOMAIN-SUFFIX,xyzporncomics.com
   - DOMAIN-SUFFIX,xyzxnxx.com
@@ -17693,10 +17771,8 @@ payload:
   - DOMAIN-SUFFIX,yaruo.info
   - DOMAIN-SUFFIX,yasetube.com
   - DOMAIN-SUFFIX,yasex.lol
-  - DOMAIN-SUFFIX,yasex.net
   - DOMAIN-SUFFIX,yasex.site
   - DOMAIN-SUFFIX,yaskorea01.tv
-  - DOMAIN-SUFFIX,yazhouse8.com
   - DOMAIN-SUFFIX,ycoo.net
   - DOMAIN-SUFFIX,yed4k.com
   - DOMAIN-SUFFIX,yedhere.net
