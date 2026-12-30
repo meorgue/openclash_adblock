@@ -1,9 +1,9 @@
-# Version: 202612291807
+# Version: 202612300008
 # Title: oisd nsfw_small
 # Description: Block. Don't break.
 # Syntax: Domains (wildcards)
-# Entries: 18018
-# Last modified: 2026-12-29T18:07:52+0000
+# Entries: 18019
+# Last modified: 2026-12-30T00:08:48+0000
 # Expires: 1 hours
 # License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 # Maintainer: Stephan van Ruth
@@ -2286,6 +2286,7 @@ payload:
   - DOMAIN-SUFFIX,bokepome.com
   - DOMAIN-SUFFIX,bokepon.com
   - DOMAIN-SUFFIX,bokepone.com
+  - DOMAIN-SUFFIX,bokepov.com
   - DOMAIN-SUFFIX,bokeppemersatu.com
   - DOMAIN-SUFFIX,bokeprare.com
   - DOMAIN-SUFFIX,bokeprit.in
@@ -3918,7 +3919,6 @@ payload:
   - DOMAIN-SUFFIX,dirtyleague.com
   - DOMAIN-SUFFIX,dirtypornphotos.com
   - DOMAIN-SUFFIX,dirtypornpics.com
-  - DOMAIN-SUFFIX,dirtypornvids.com
   - DOMAIN-SUFFIX,dirtyroulette.com
   - DOMAIN-SUFFIX,dirtyshack.com
   - DOMAIN-SUFFIX,dirtyship.com
@@ -14488,6 +14488,7 @@ payload:
   - DOMAIN-SUFFIX,stripchatgirls.com
   - DOMAIN-SUFFIX,stripchatlive.com
   - DOMAIN-SUFFIX,stripchatnow.com
+  - DOMAIN-SUFFIX,stripchatonline.com
   - DOMAIN-SUFFIX,stripchatpremium.com
   - DOMAIN-SUFFIX,stripchatprivate.com
   - DOMAIN-SUFFIX,stripchats.app
@@ -15420,7 +15421,6 @@ payload:
   - DOMAIN-SUFFIX,tubesafari.org
   - DOMAIN-SUFFIX,tubesexfilms.com
   - DOMAIN-SUFFIX,tubesexlikes.com
-  - DOMAIN-SUFFIX,tubesexvideo.com
   - DOMAIN-SUFFIX,tubespin.tv
   - DOMAIN-SUFFIX,tubesplash.com
   - DOMAIN-SUFFIX,tubetip.com
@@ -17327,6 +17327,7 @@ payload:
   - DOMAIN-SUFFIX,xxsy.net
   - DOMAIN-SUFFIX,xxsypro.com
   - DOMAIN-SUFFIX,xxthots.com
+  - DOMAIN-SUFFIX,xxtwins.com
   - DOMAIN-SUFFIX,xxu.mobi
   - DOMAIN-SUFFIX,xxvideos.blog
   - DOMAIN-SUFFIX,xxvideos.love
