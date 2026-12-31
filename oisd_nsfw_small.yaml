@@ -1,9 +1,9 @@
-# Version: 202612301204
+# Version: 202612310259
 # Title: oisd nsfw_small
 # Description: Block. Don't break.
 # Syntax: Domains (wildcards)
-# Entries: 18076
-# Last modified: 2026-12-30T12:04:19+0000
+# Entries: 18079
+# Last modified: 2026-12-31T02:59:25+0000
 # Expires: 1 hours
 # License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 # Maintainer: Stephan van Ruth
@@ -2273,6 +2273,7 @@ payload:
   - DOMAIN-SUFFIX,bokeplot.com
   - DOMAIN-SUFFIX,bokeplus.com
   - DOMAIN-SUFFIX,bokepmama.me
+  - DOMAIN-SUFFIX,bokepmama.tokyo
   - DOMAIN-SUFFIX,bokepmantap.in
   - DOMAIN-SUFFIX,bokepmax.com
   - DOMAIN-SUFFIX,bokepmontok.com
@@ -9789,6 +9790,7 @@ payload:
   - DOMAIN-SUFFIX,mmshunt.net
   - DOMAIN-SUFFIX,mmsmasala69.com
   - DOMAIN-SUFFIX,mmsmaza.org
+  - DOMAIN-SUFFIX,mmspapa.com
   - DOMAIN-SUFFIX,mmsraja.com
   - DOMAIN-SUFFIX,mmstown.com
   - DOMAIN-SUFFIX,mmstown.net
@@ -14505,6 +14507,7 @@ payload:
   - DOMAIN-SUFFIX,stripchats.website
   - DOMAIN-SUFFIX,stripchatshow.global
   - DOMAIN-SUFFIX,stripchattv.com
+  - DOMAIN-SUFFIX,stripchatwebcam.com
   - DOMAIN-SUFFIX,stripdirty.com
   - DOMAIN-SUFFIX,striphours.com
   - DOMAIN-SUFFIX,striphub.cam
